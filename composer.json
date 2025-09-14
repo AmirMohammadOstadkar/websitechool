@@ -1,0 +1,6 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "*",
+        "morilog/jalali": "^3.4"
+    }
+}

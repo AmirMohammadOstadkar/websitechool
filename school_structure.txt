@@ -1,0 +1,3108 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 124A-F69A
+D:.
+³   composer.json
+³   composer.lock
+³   db.php
+³   index.php
+³   schoolai (10).sql
+³   schoolai.sql
+³   school_structure.txt
+³   structure.txt
+³   test_db.php
+³   
+ÃÄÄÄadmin
+³   ³   add_article.php
+³   ³   add_post.php
+³   ³   add_student.php
+³   ³   add_teacher.php
+³   ³   assign_subjects.php
+³   ³   attendance_report.php
+³   ³   classes.php
+³   ³   dashboard.php
+³   ³   delete_student.php
+³   ³   edit_article.php
+³   ³   edit_post.php
+³   ³   grades.php
+³   ³   header.php
+³   ³   login.php
+³   ³   logout.php
+³   ³   manage_articles.php
+³   ³   posts.php
+³   ³   save_student.php
+³   ³   save_teacher.php
+³   ³   students.php
+³   ³   subjects.php
+³   ³   teachers.php
+³   ³   upload_students.php
+³   ³   viewers.php
+³   ³   view_student_grades.php
+³   ³   
+³   ÀÄÄÄreports
+³           class_report.php
+³           student_report.php
+³           subject_report.php
+³           
+ÃÄÄÄlibs
+³   ÀÄÄÄPhpSpreadsheet
+³       ³   CHANGELOG.md
+³       ³   composer.json
+³       ³   CONTRIBUTING.md
+³       ³   LICENSE
+³       ³   README.md
+³       ³   
+³       ÀÄÄÄsrc
+³           ÀÄÄÄPhpSpreadsheet
+³               ³   CellReferenceHelper.php
+³               ³   Comment.php
+³               ³   DefinedName.php
+³               ³   Exception.php
+³               ³   HashTable.php
+³               ³   IComparable.php
+³               ³   IOFactory.php
+³               ³   NamedFormula.php
+³               ³   NamedRange.php
+³               ³   ReferenceHelper.php
+³               ³   Settings.php
+³               ³   Spreadsheet.php
+³               ³   Theme.php
+³               ³   
+³               ÃÄÄÄCalculation
+³               ³   ³   ArrayEnabled.php
+³               ³   ³   BinaryComparison.php
+³               ³   ³   Calculation.php
+³               ³   ³   CalculationBase.php
+³               ³   ³   CalculationLocale.php
+³               ³   ³   Category.php
+³               ³   ³   Exception.php
+³               ³   ³   ExceptionHandler.php
+³               ³   ³   FormulaParser.php
+³               ³   ³   FormulaToken.php
+³               ³   ³   FunctionArray.php
+³               ³   ³   Functions.php
+³               ³   ³   
+³               ³   ÃÄÄÄDatabase
+³               ³   ³       DatabaseAbstract.php
+³               ³   ³       DAverage.php
+³               ³   ³       DCount.php
+³               ³   ³       DCountA.php
+³               ³   ³       DGet.php
+³               ³   ³       DMax.php
+³               ³   ³       DMin.php
+³               ³   ³       DProduct.php
+³               ³   ³       DStDev.php
+³               ³   ³       DStDevP.php
+³               ³   ³       DSum.php
+³               ³   ³       DVar.php
+³               ³   ³       DVarP.php
+³               ³   ³       
+³               ³   ÃÄÄÄDateTimeExcel
+³               ³   ³       Constants.php
+³               ³   ³       Current.php
+³               ³   ³       Date.php
+³               ³   ³       DateParts.php
+³               ³   ³       DateValue.php
+³               ³   ³       Days.php
+³               ³   ³       Days360.php
+³               ³   ³       Difference.php
+³               ³   ³       Helpers.php
+³               ³   ³       Month.php
+³               ³   ³       NetworkDays.php
+³               ³   ³       Time.php
+³               ³   ³       TimeParts.php
+³               ³   ³       TimeValue.php
+³               ³   ³       Week.php
+³               ³   ³       WorkDay.php
+³               ³   ³       YearFrac.php
+³               ³   ³       
+³               ³   ÃÄÄÄEngine
+³               ³   ³   ³   ArrayArgumentHelper.php
+³               ³   ³   ³   ArrayArgumentProcessor.php
+³               ³   ³   ³   BranchPruner.php
+³               ³   ³   ³   CyclicReferenceStack.php
+³               ³   ³   ³   FormattedNumber.php
+³               ³   ³   ³   Logger.php
+³               ³   ³   ³   
+³               ³   ³   ÀÄÄÄOperands
+³               ³   ³           Operand.php
+³               ³   ³           StructuredReference.php
+³               ³   ³           
+³               ³   ÃÄÄÄEngineering
+³               ³   ³       BesselI.php
+³               ³   ³       BesselJ.php
+³               ³   ³       BesselK.php
+³               ³   ³       BesselY.php
+³               ³   ³       BitWise.php
+³               ³   ³       Compare.php
+³               ³   ³       Complex.php
+³               ³   ³       ComplexFunctions.php
+³               ³   ³       ComplexOperations.php
+³               ³   ³       Constants.php
+³               ³   ³       ConvertBase.php
+³               ³   ³       ConvertBinary.php
+³               ³   ³       ConvertDecimal.php
+³               ³   ³       ConvertHex.php
+³               ³   ³       ConvertOctal.php
+³               ³   ³       ConvertUOM.php
+³               ³   ³       EngineeringValidations.php
+³               ³   ³       Erf.php
+³               ³   ³       ErfC.php
+³               ³   ³       
+³               ³   ÃÄÄÄFinancial
+³               ³   ³   ³   Amortization.php
+³               ³   ³   ³   Constants.php
+³               ³   ³   ³   Coupons.php
+³               ³   ³   ³   Depreciation.php
+³               ³   ³   ³   Dollar.php
+³               ³   ³   ³   FinancialValidations.php
+³               ³   ³   ³   Helpers.php
+³               ³   ³   ³   InterestRate.php
+³               ³   ³   ³   TreasuryBill.php
+³               ³   ³   ³   
+³               ³   ³   ÃÄÄÄCashFlow
+³               ³   ³   ³   ³   CashFlowValidations.php
+³               ³   ³   ³   ³   Single.php
+³               ³   ³   ³   ³   
+³               ³   ³   ³   ÃÄÄÄConstant
+³               ³   ³   ³   ³   ³   Periodic.php
+³               ³   ³   ³   ³   ³   
+³               ³   ³   ³   ³   ÀÄÄÄPeriodic
+³               ³   ³   ³   ³           Cumulative.php
+³               ³   ³   ³   ³           Interest.php
+³               ³   ³   ³   ³           InterestAndPrincipal.php
+³               ³   ³   ³   ³           Payments.php
+³               ³   ³   ³   ³           
+³               ³   ³   ³   ÀÄÄÄVariable
+³               ³   ³   ³           NonPeriodic.php
+³               ³   ³   ³           Periodic.php
+³               ³   ³   ³           
+³               ³   ³   ÀÄÄÄSecurities
+³               ³   ³           AccruedInterest.php
+³               ³   ³           Price.php
+³               ³   ³           Rates.php
+³               ³   ³           SecurityValidations.php
+³               ³   ³           Yields.php
+³               ³   ³           
+³               ³   ÃÄÄÄInformation
+³               ³   ³       ErrorValue.php
+³               ³   ³       ExcelError.php
+³               ³   ³       Value.php
+³               ³   ³       
+³               ³   ÃÄÄÄInternal
+³               ³   ³       ExcelArrayPseudoFunctions.php
+³               ³   ³       MakeMatrix.php
+³               ³   ³       WildcardMatch.php
+³               ³   ³       
+³               ³   ÃÄÄÄlocale
+³               ³   ³   ³   Translations.xlsx
+³               ³   ³   ³   
+³               ³   ³   ÃÄÄÄbg
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄcs
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄda
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄde
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄen
+³               ³   ³   ³   ÀÄÄÄuk
+³               ³   ³   ³           config
+³               ³   ³   ³           
+³               ³   ³   ÃÄÄÄes
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄfi
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄfr
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄhu
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄit
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄnb
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄnl
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄpl
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄpt
+³               ³   ³   ³   ³   config
+³               ³   ³   ³   ³   functions
+³               ³   ³   ³   ³   
+³               ³   ³   ³   ÀÄÄÄbr
+³               ³   ³   ³           config
+³               ³   ³   ³           functions
+³               ³   ³   ³           
+³               ³   ³   ÃÄÄÄru
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÃÄÄÄsv
+³               ³   ³   ³       config
+³               ³   ³   ³       functions
+³               ³   ³   ³       
+³               ³   ³   ÀÄÄÄtr
+³               ³   ³           config
+³               ³   ³           functions
+³               ³   ³           
+³               ³   ÃÄÄÄLogical
+³               ³   ³       Boolean.php
+³               ³   ³       Conditional.php
+³               ³   ³       Operations.php
+³               ³   ³       
+³               ³   ÃÄÄÄLookupRef
+³               ³   ³       Address.php
+³               ³   ³       ChooseRowsEtc.php
+³               ³   ³       ExcelMatch.php
+³               ³   ³       Filter.php
+³               ³   ³       Formula.php
+³               ³   ³       Helpers.php
+³               ³   ³       HLookup.php
+³               ³   ³       Hstack.php
+³               ³   ³       Hyperlink.php
+³               ³   ³       Indirect.php
+³               ³   ³       Lookup.php
+³               ³   ³       LookupBase.php
+³               ³   ³       LookupRefValidations.php
+³               ³   ³       Matrix.php
+³               ³   ³       Offset.php
+³               ³   ³       RowColumnInformation.php
+³               ³   ³       Selection.php
+³               ³   ³       Sort.php
+³               ³   ³       TorowTocol.php
+³               ³   ³       Unique.php
+³               ³   ³       VLookup.php
+³               ³   ³       Vstack.php
+³               ³   ³       
+³               ³   ÃÄÄÄMathTrig
+³               ³   ³   ³   Absolute.php
+³               ³   ³   ³   Angle.php
+³               ³   ³   ³   Arabic.php
+³               ³   ³   ³   Base.php
+³               ³   ³   ³   Ceiling.php
+³               ³   ³   ³   Combinations.php
+³               ³   ³   ³   Exp.php
+³               ³   ³   ³   Factorial.php
+³               ³   ³   ³   Floor.php
+³               ³   ³   ³   Gcd.php
+³               ³   ³   ³   Helpers.php
+³               ³   ³   ³   IntClass.php
+³               ³   ³   ³   Lcm.php
+³               ³   ³   ³   Logarithms.php
+³               ³   ³   ³   MatrixFunctions.php
+³               ³   ³   ³   Operations.php
+³               ³   ³   ³   Random.php
+³               ³   ³   ³   Roman.php
+³               ³   ³   ³   Round.php
+³               ³   ³   ³   SeriesSum.php
+³               ³   ³   ³   Sign.php
+³               ³   ³   ³   Sqrt.php
+³               ³   ³   ³   Subtotal.php
+³               ³   ³   ³   Sum.php
+³               ³   ³   ³   SumSquares.php
+³               ³   ³   ³   Trunc.php
+³               ³   ³   ³   
+³               ³   ³   ÀÄÄÄTrig
+³               ³   ³           Cosecant.php
+³               ³   ³           Cosine.php
+³               ³   ³           Cotangent.php
+³               ³   ³           Secant.php
+³               ³   ³           Sine.php
+³               ³   ³           Tangent.php
+³               ³   ³           
+³               ³   ÃÄÄÄStatistical
+³               ³   ³   ³   AggregateBase.php
+³               ³   ³   ³   Averages.php
+³               ³   ³   ³   Conditional.php
+³               ³   ³   ³   Confidence.php
+³               ³   ³   ³   Counts.php
+³               ³   ³   ³   Deviations.php
+³               ³   ³   ³   Maximum.php
+³               ³   ³   ³   MaxMinBase.php
+³               ³   ³   ³   Minimum.php
+³               ³   ³   ³   Percentiles.php
+³               ³   ³   ³   Permutations.php
+³               ³   ³   ³   Size.php
+³               ³   ³   ³   StandardDeviations.php
+³               ³   ³   ³   Standardize.php
+³               ³   ³   ³   StatisticalValidations.php
+³               ³   ³   ³   Trends.php
+³               ³   ³   ³   VarianceBase.php
+³               ³   ³   ³   Variances.php
+³               ³   ³   ³   
+³               ³   ³   ÃÄÄÄAverages
+³               ³   ³   ³       Mean.php
+³               ³   ³   ³       
+³               ³   ³   ÀÄÄÄDistributions
+³               ³   ³           Beta.php
+³               ³   ³           Binomial.php
+³               ³   ³           ChiSquared.php
+³               ³   ³           DistributionValidations.php
+³               ³   ³           Exponential.php
+³               ³   ³           F.php
+³               ³   ³           Fisher.php
+³               ³   ³           Gamma.php
+³               ³   ³           GammaBase.php
+³               ³   ³           HyperGeometric.php
+³               ³   ³           LogNormal.php
+³               ³   ³           NewtonRaphson.php
+³               ³   ³           Normal.php
+³               ³   ³           Poisson.php
+³               ³   ³           StandardNormal.php
+³               ³   ³           StudentT.php
+³               ³   ³           Weibull.php
+³               ³   ³           
+³               ³   ÃÄÄÄTextData
+³               ³   ³       CaseConvert.php
+³               ³   ³       CharacterConvert.php
+³               ³   ³       Concatenate.php
+³               ³   ³       Extract.php
+³               ³   ³       Format.php
+³               ³   ³       Helpers.php
+³               ³   ³       Replace.php
+³               ³   ³       Search.php
+³               ³   ³       Text.php
+³               ³   ³       Trim.php
+³               ³   ³       
+³               ³   ÃÄÄÄToken
+³               ³   ³       Stack.php
+³               ³   ³       
+³               ³   ÀÄÄÄWeb
+³               ³           Service.php
+³               ³           
+³               ÃÄÄÄCell
+³               ³       AddressHelper.php
+³               ³       AddressRange.php
+³               ³       AdvancedValueBinder.php
+³               ³       Cell.php
+³               ³       CellAddress.php
+³               ³       CellRange.php
+³               ³       ColumnRange.php
+³               ³       Coordinate.php
+³               ³       DataType.php
+³               ³       DataValidation.php
+³               ³       DataValidator.php
+³               ³       DefaultValueBinder.php
+³               ³       Hyperlink.php
+³               ³       IgnoredErrors.php
+³               ³       IValueBinder.php
+³               ³       RowRange.php
+³               ³       StringValueBinder.php
+³               ³       
+³               ÃÄÄÄChart
+³               ³   ³   Axis.php
+³               ³   ³   AxisText.php
+³               ³   ³   Chart.php
+³               ³   ³   ChartColor.php
+³               ³   ³   DataSeries.php
+³               ³   ³   DataSeriesValues.php
+³               ³   ³   Exception.php
+³               ³   ³   GridLines.php
+³               ³   ³   Layout.php
+³               ³   ³   Legend.php
+³               ³   ³   PlotArea.php
+³               ³   ³   Properties.php
+³               ³   ³   Title.php
+³               ³   ³   TrendLine.php
+³               ³   ³   
+³               ³   ÀÄÄÄRenderer
+³               ³           IRenderer.php
+³               ³           JpGraph.php
+³               ³           JpGraphRendererBase.php
+³               ³           MtJpGraphRenderer.php
+³               ³           PHP Charting Libraries.txt
+³               ³           
+³               ÃÄÄÄCollection
+³               ³   ³   Cells.php
+³               ³   ³   CellsFactory.php
+³               ³   ³   
+³               ³   ÀÄÄÄMemory
+³               ³           SimpleCache1.php
+³               ³           SimpleCache3.php
+³               ³           
+³               ÃÄÄÄDocument
+³               ³       Properties.php
+³               ³       Security.php
+³               ³       
+³               ÃÄÄÄHelper
+³               ³       Dimension.php
+³               ³       Downloader.php
+³               ³       Handler.php
+³               ³       Html.php
+³               ³       Sample.php
+³               ³       Size.php
+³               ³       TextGrid.php
+³               ³       
+³               ÃÄÄÄReader
+³               ³   ³   BaseReader.php
+³               ³   ³   Csv.php
+³               ³   ³   DefaultReadFilter.php
+³               ³   ³   Exception.php
+³               ³   ³   Gnumeric.php
+³               ³   ³   Html.php
+³               ³   ³   IReader.php
+³               ³   ³   IReadFilter.php
+³               ³   ³   Ods.php
+³               ³   ³   Slk.php
+³               ³   ³   Xls.php
+³               ³   ³   XlsBase.php
+³               ³   ³   Xlsx.php
+³               ³   ³   Xml.php
+³               ³   ³   
+³               ³   ÃÄÄÄCsv
+³               ³   ³       Delimiter.php
+³               ³   ³       
+³               ³   ÃÄÄÄGnumeric
+³               ³   ³       PageSetup.php
+³               ³   ³       Properties.php
+³               ³   ³       Styles.php
+³               ³   ³       
+³               ³   ÃÄÄÄOds
+³               ³   ³       AutoFilter.php
+³               ³   ³       BaseLoader.php
+³               ³   ³       DefinedNames.php
+³               ³   ³       FormulaTranslator.php
+³               ³   ³       PageSettings.php
+³               ³   ³       Properties.php
+³               ³   ³       
+³               ³   ÃÄÄÄSecurity
+³               ³   ³       XmlScanner.php
+³               ³   ³       
+³               ³   ÃÄÄÄXls
+³               ³   ³   ³   Biff5.php
+³               ³   ³   ³   Biff8.php
+³               ³   ³   ³   Color.php
+³               ³   ³   ³   ConditionalFormatting.php
+³               ³   ³   ³   DataValidationHelper.php
+³               ³   ³   ³   ErrorCode.php
+³               ³   ³   ³   Escher.php
+³               ³   ³   ³   ListFunctions.php
+³               ³   ³   ³   LoadSpreadsheet.php
+³               ³   ³   ³   Mappings.php
+³               ³   ³   ³   MD5.php
+³               ³   ³   ³   RC4.php
+³               ³   ³   ³   
+³               ³   ³   ÃÄÄÄColor
+³               ³   ³   ³       BIFF5.php
+³               ³   ³   ³       BIFF8.php
+³               ³   ³   ³       BuiltIn.php
+³               ³   ³   ³       
+³               ³   ³   ÀÄÄÄStyle
+³               ³   ³           Border.php
+³               ³   ³           CellAlignment.php
+³               ³   ³           CellFont.php
+³               ³   ³           FillPattern.php
+³               ³   ³           
+³               ³   ÃÄÄÄXlsx
+³               ³   ³       AutoFilter.php
+³               ³   ³       BaseParserClass.php
+³               ³   ³       Chart.php
+³               ³   ³       ColumnAndRowAttributes.php
+³               ³   ³       ConditionalStyles.php
+³               ³   ³       DataValidations.php
+³               ³   ³       Hyperlinks.php
+³               ³   ³       Namespaces.php
+³               ³   ³       PageSetup.php
+³               ³   ³       Properties.php
+³               ³   ³       SharedFormula.php
+³               ³   ³       SheetViewOptions.php
+³               ³   ³       SheetViews.php
+³               ³   ³       Styles.php
+³               ³   ³       TableReader.php
+³               ³   ³       Theme.php
+³               ³   ³       WorkbookView.php
+³               ³   ³       
+³               ³   ÀÄÄÄXml
+³               ³       ³   DataValidations.php
+³               ³       ³   PageSettings.php
+³               ³       ³   Properties.php
+³               ³       ³   Style.php
+³               ³       ³   
+³               ³       ÀÄÄÄStyle
+³               ³               Alignment.php
+³               ³               Border.php
+³               ³               Fill.php
+³               ³               Font.php
+³               ³               NumberFormat.php
+³               ³               StyleBase.php
+³               ³               
+³               ÃÄÄÄRichText
+³               ³       ITextElement.php
+³               ³       RichText.php
+³               ³       Run.php
+³               ³       TextElement.php
+³               ³       
+³               ÃÄÄÄShared
+³               ³   ³   CodePage.php
+³               ³   ³   Date.php
+³               ³   ³   Drawing.php
+³               ³   ³   Escher.php
+³               ³   ³   File.php
+³               ³   ³   Font.php
+³               ³   ³   IntOrFloat.php
+³               ³   ³   OLE.php
+³               ³   ³   OLERead.php
+³               ³   ³   PasswordHasher.php
+³               ³   ³   StringHelper.php
+³               ³   ³   TimeZone.php
+³               ³   ³   Xls.php
+³               ³   ³   XMLWriter.php
+³               ³   ³   
+³               ³   ÃÄÄÄEscher
+³               ³   ³   ³   DgContainer.php
+³               ³   ³   ³   DggContainer.php
+³               ³   ³   ³   
+³               ³   ³   ÃÄÄÄDgContainer
+³               ³   ³   ³   ³   SpgrContainer.php
+³               ³   ³   ³   ³   
+³               ³   ³   ³   ÀÄÄÄSpgrContainer
+³               ³   ³   ³           SpContainer.php
+³               ³   ³   ³           
+³               ³   ³   ÀÄÄÄDggContainer
+³               ³   ³       ³   BstoreContainer.php
+³               ³   ³       ³   
+³               ³   ³       ÀÄÄÄBstoreContainer
+³               ³   ³           ³   BSE.php
+³               ³   ³           ³   
+³               ³   ³           ÀÄÄÄBSE
+³               ³   ³                   Blip.php
+³               ³   ³                   
+³               ³   ÃÄÄÄOLE
+³               ³   ³   ³   ChainedBlockStream.php
+³               ³   ³   ³   PPS.php
+³               ³   ³   ³   
+³               ³   ³   ÀÄÄÄPPS
+³               ³   ³           File.php
+³               ³   ³           Root.php
+³               ³   ³           
+³               ³   ÀÄÄÄTrend
+³               ³           BestFit.php
+³               ³           ExponentialBestFit.php
+³               ³           LinearBestFit.php
+³               ³           LogarithmicBestFit.php
+³               ³           PolynomialBestFit.php
+³               ³           PowerBestFit.php
+³               ³           Trend.php
+³               ³           
+³               ÃÄÄÄStyle
+³               ³   ³   Alignment.php
+³               ³   ³   Border.php
+³               ³   ³   Borders.php
+³               ³   ³   Color.php
+³               ³   ³   Conditional.php
+³               ³   ³   Fill.php
+³               ³   ³   Font.php
+³               ³   ³   NumberFormat.php
+³               ³   ³   Protection.php
+³               ³   ³   RgbTint.php
+³               ³   ³   Style.php
+³               ³   ³   Supervisor.php
+³               ³   ³   
+³               ³   ÃÄÄÄConditionalFormatting
+³               ³   ³   ³   CellMatcher.php
+³               ³   ³   ³   CellStyleAssessor.php
+³               ³   ³   ³   ConditionalColorScale.php
+³               ³   ³   ³   ConditionalDataBar.php
+³               ³   ³   ³   ConditionalDataBarExtension.php
+³               ³   ³   ³   ConditionalFormattingRuleExtension.php
+³               ³   ³   ³   ConditionalFormatValueObject.php
+³               ³   ³   ³   StyleMerger.php
+³               ³   ³   ³   Wizard.php
+³               ³   ³   ³   
+³               ³   ³   ÀÄÄÄWizard
+³               ³   ³           Blanks.php
+³               ³   ³           CellValue.php
+³               ³   ³           DateValue.php
+³               ³   ³           Duplicates.php
+³               ³   ³           Errors.php
+³               ³   ³           Expression.php
+³               ³   ³           TextValue.php
+³               ³   ³           WizardAbstract.php
+³               ³   ³           WizardInterface.php
+³               ³   ³           
+³               ³   ÀÄÄÄNumberFormat
+³               ³       ³   BaseFormatter.php
+³               ³       ³   DateFormatter.php
+³               ³       ³   Formatter.php
+³               ³       ³   FractionFormatter.php
+³               ³       ³   NumberFormatter.php
+³               ³       ³   PercentageFormatter.php
+³               ³       ³   
+³               ³       ÀÄÄÄWizard
+³               ³               Accounting.php
+³               ³               Currency.php
+³               ³               CurrencyBase.php
+³               ³               CurrencyNegative.php
+³               ³               Date.php
+³               ³               DateTime.php
+³               ³               DateTimeWizard.php
+³               ³               Duration.php
+³               ³               Locale.php
+³               ³               Number.php
+³               ³               NumberBase.php
+³               ³               Percentage.php
+³               ³               Scientific.php
+³               ³               Time.php
+³               ³               Wizard.php
+³               ³               
+³               ÃÄÄÄWorksheet
+³               ³   ³   AutoFilter.php
+³               ³   ³   AutoFit.php
+³               ³   ³   BaseDrawing.php
+³               ³   ³   CellIterator.php
+³               ³   ³   Column.php
+³               ³   ³   ColumnCellIterator.php
+³               ³   ³   ColumnDimension.php
+³               ³   ³   ColumnIterator.php
+³               ³   ³   Dimension.php
+³               ³   ³   Drawing.php
+³               ³   ³   HeaderFooter.php
+³               ³   ³   HeaderFooterDrawing.php
+³               ³   ³   Iterator.php
+³               ³   ³   MemoryDrawing.php
+³               ³   ³   PageBreak.php
+³               ³   ³   PageMargins.php
+³               ³   ³   PageSetup.php
+³               ³   ³   Pane.php
+³               ³   ³   ProtectedRange.php
+³               ³   ³   Protection.php
+³               ³   ³   Row.php
+³               ³   ³   RowCellIterator.php
+³               ³   ³   RowDimension.php
+³               ³   ³   RowIterator.php
+³               ³   ³   SheetView.php
+³               ³   ³   Table.php
+³               ³   ³   Validations.php
+³               ³   ³   Worksheet.php
+³               ³   ³   
+³               ³   ÃÄÄÄAutoFilter
+³               ³   ³   ³   Column.php
+³               ³   ³   ³   
+³               ³   ³   ÀÄÄÄColumn
+³               ³   ³           Rule.php
+³               ³   ³           
+³               ³   ÃÄÄÄDrawing
+³               ³   ³       Shadow.php
+³               ³   ³       
+³               ³   ÀÄÄÄTable
+³               ³           Column.php
+³               ³           TableDxfsStyle.php
+³               ³           TableStyle.php
+³               ³           
+³               ÀÄÄÄWriter
+³                   ³   BaseWriter.php
+³                   ³   Csv.php
+³                   ³   Exception.php
+³                   ³   Html.php
+³                   ³   IWriter.php
+³                   ³   Ods.php
+³                   ³   Pdf.php
+³                   ³   Xls.php
+³                   ³   Xlsx.php
+³                   ³   ZipStream0.php
+³                   ³   ZipStream2.php
+³                   ³   ZipStream3.php
+³                   ³   
+³                   ÃÄÄÄOds
+³                   ³   ³   AutoFilters.php
+³                   ³   ³   Content.php
+³                   ³   ³   Formula.php
+³                   ³   ³   Meta.php
+³                   ³   ³   MetaInf.php
+³                   ³   ³   Mimetype.php
+³                   ³   ³   NamedExpressions.php
+³                   ³   ³   Settings.php
+³                   ³   ³   Styles.php
+³                   ³   ³   Thumbnails.php
+³                   ³   ³   WriterPart.php
+³                   ³   ³   
+³                   ³   ÀÄÄÄCell
+³                   ³           Comment.php
+³                   ³           Style.php
+³                   ³           
+³                   ÃÄÄÄPdf
+³                   ³       Dompdf.php
+³                   ³       Mpdf.php
+³                   ³       Tcpdf.php
+³                   ³       
+³                   ÃÄÄÄXls
+³                   ³   ³   BIFFwriter.php
+³                   ³   ³   CellDataValidation.php
+³                   ³   ³   ConditionalHelper.php
+³                   ³   ³   ErrorCode.php
+³                   ³   ³   Escher.php
+³                   ³   ³   Font.php
+³                   ³   ³   Parser.php
+³                   ³   ³   Workbook.php
+³                   ³   ³   Worksheet.php
+³                   ³   ³   Xf.php
+³                   ³   ³   
+³                   ³   ÀÄÄÄStyle
+³                   ³           CellAlignment.php
+³                   ³           CellBorder.php
+³                   ³           CellFill.php
+³                   ³           
+³                   ÀÄÄÄXlsx
+³                           AutoFilter.php
+³                           Chart.php
+³                           Comments.php
+³                           ContentTypes.php
+³                           DefinedNames.php
+³                           DocProps.php
+³                           Drawing.php
+³                           FunctionPrefix.php
+³                           Metadata.php
+³                           Rels.php
+³                           RelsRibbon.php
+³                           RelsVBA.php
+³                           StringTable.php
+³                           Style.php
+³                           Table.php
+³                           Theme.php
+³                           Workbook.php
+³                           Worksheet.php
+³                           WriterPart.php
+³                           
+ÃÄÄÄstudent
+³       attendance_report.php
+³       dashboard.php
+³       grades.php
+³       login.php
+³       logout.php
+³       materials.php
+³       posts.php
+³       report_card.php
+³       student_dashboard.php
+³       student_login.php
+³       view_post.php
+³       
+ÃÄÄÄteacher
+³   ³   activity_report.php
+³   ³   add_activity.php
+³   ³   add_post.php
+³   ³   add_score.php
+³   ³   attendance_form.php
+³   ³   attendance_report.php
+³   ³   classes.php
+³   ³   dashboard.php
+³   ³   edit_post.php
+³   ³   edit_student.php
+³   ³   get_students.php
+³   ³   group_compare.php
+³   ³   group_compare_report.php
+³   ³   group_report.php
+³   ³   group_score.php
+³   ³   header.php
+³   ³   individual_score.php
+³   ³   login.php
+³   ³   logout.php
+³   ³   posts.php
+³   ³   profile.php
+³   ³   report_individual.php
+³   ³   save_attendance.php
+³   ³   save_group_score.php
+³   ³   save_score.php
+³   ³   students.php
+³   ³   teacher_dashboard.php
+³   ³   teacher_login.php
+³   ³   teacher_students.php
+³   ³   
+³   ÀÄÄÄreports
+³           class_report.php
+³           student_report.php
+³           subject_report.php
+³           
+ÀÄÄÄvendor
+    ³   autoload.php
+    ³   
+    ÃÄÄÄbeberlei
+    ³   ÀÄÄÄassert
+    ³       ³   composer.json
+    ³       ³   LICENSE
+    ³       ³   
+    ³       ÀÄÄÄlib
+    ³           ÀÄÄÄAssert
+    ³                   Assert.php
+    ³                   Assertion.php
+    ³                   AssertionChain.php
+    ³                   AssertionFailedException.php
+    ³                   functions.php
+    ³                   InvalidArgumentException.php
+    ³                   LazyAssertion.php
+    ³                   LazyAssertionException.php
+    ³                   
+    ÃÄÄÄbin
+    ³       carbon
+    ³       carbon.bat
+    ³       
+    ÃÄÄÄcarbonphp
+    ³   ÀÄÄÄcarbon-doctrine-types
+    ³       ³   composer.json
+    ³       ³   LICENSE
+    ³       ³   README.md
+    ³       ³   
+    ³       ÀÄÄÄsrc
+    ³           ÀÄÄÄCarbon
+    ³               ÀÄÄÄDoctrine
+    ³                       CarbonDoctrineType.php
+    ³                       CarbonImmutableType.php
+    ³                       CarbonType.php
+    ³                       CarbonTypeConverter.php
+    ³                       DateTimeDefaultPrecision.php
+    ³                       DateTimeImmutableType.php
+    ³                       DateTimeType.php
+    ³                       
+    ÃÄÄÄcomposer
+    ³   ³   autoload_classmap.php
+    ³   ³   autoload_files.php
+    ³   ³   autoload_namespaces.php
+    ³   ³   autoload_psr4.php
+    ³   ³   autoload_real.php
+    ³   ³   autoload_static.php
+    ³   ³   ClassLoader.php
+    ³   ³   installed.json
+    ³   ³   installed.php
+    ³   ³   InstalledVersions.php
+    ³   ³   LICENSE
+    ³   ³   platform_check.php
+    ³   ³   
+    ³   ÀÄÄÄpcre
+    ³       ³   composer.json
+    ³       ³   extension.neon
+    ³       ³   LICENSE
+    ³       ³   README.md
+    ³       ³   
+    ³       ÀÄÄÄsrc
+    ³           ³   MatchAllResult.php
+    ³           ³   MatchAllStrictGroupsResult.php
+    ³           ³   MatchAllWithOffsetsResult.php
+    ³           ³   MatchResult.php
+    ³           ³   MatchStrictGroupsResult.php
+    ³           ³   MatchWithOffsetsResult.php
+    ³           ³   PcreException.php
+    ³           ³   Preg.php
+    ³           ³   Regex.php
+    ³           ³   ReplaceResult.php
+    ³           ³   UnexpectedNullMatchException.php
+    ³           ³   
+    ³           ÀÄÄÄPHPStan
+    ³                   InvalidRegexPatternRule.php
+    ³                   PregMatchFlags.php
+    ³                   PregMatchParameterOutTypeExtension.php
+    ³                   PregMatchTypeSpecifyingExtension.php
+    ³                   PregReplaceCallbackClosureTypeExtension.php
+    ³                   UnsafeStrictGroupsCallRule.php
+    ³                   
+    ÃÄÄÄmaennchen
+    ³   ÀÄÄÄzipstream-php
+    ³       ³   .editorconfig
+    ³       ³   .gitattributes
+    ³       ³   .gitignore
+    ³       ³   .php-cs-fixer.dist.php
+    ³       ³   .tool-versions
+    ³       ³   composer.json
+    ³       ³   LICENSE
+    ³       ³   phpdoc.dist.xml
+    ³       ³   phpunit.xml.dist
+    ³       ³   psalm.xml
+    ³       ³   README.md
+    ³       ³   
+    ³       ÃÄÄÄ.github
+    ³       ³   ³   CODE_OF_CONDUCT.md
+    ³       ³   ³   CONTRIBUTING.md
+    ³       ³   ³   dependabot.yml
+    ³       ³   ³   FUNDING.yml
+    ³       ³   ³   PULL_REQUEST_TEMPLATE.md
+    ³       ³   ³   scorecard.yml
+    ³       ³   ³   SECURITY.md
+    ³       ³   ³   
+    ³       ³   ÃÄÄÄISSUE_TEMPLATE
+    ³       ³   ³       BUG.yml
+    ³       ³   ³       FEATURE.yml
+    ³       ³   ³       
+    ³       ³   ÃÄÄÄPULL_REQUEST_TEMPLATE
+    ³       ³   ³       FAILING_TEST.md
+    ³       ³   ³       FIX.md
+    ³       ³   ³       IMPROVEMENT.md
+    ³       ³   ³       NEW_FEATURE.md
+    ³       ³   ³       
+    ³       ³   ÀÄÄÄworkflows
+    ³       ³           branch_main.yml
+    ³       ³           part_dependabot.yml
+    ³       ³           part_docs.yml
+    ³       ³           part_release.yml
+    ³       ³           part_test.yml
+    ³       ³           pr.yml
+    ³       ³           scorecard.yml
+    ³       ³           tag-beta.yml
+    ³       ³           tag-stable.yml
+    ³       ³           
+    ³       ÃÄÄÄ.phive
+    ³       ³       phars.xml
+    ³       ³       
+    ³       ÃÄÄÄ.phpdoc
+    ³       ³   ÀÄÄÄtemplate
+    ³       ³           base.html.twig
+    ³       ³           
+    ³       ÃÄÄÄguides
+    ³       ³       ContentLength.rst
+    ³       ³       FlySystem.rst
+    ³       ³       index.rst
+    ³       ³       Nginx.rst
+    ³       ³       Options.rst
+    ³       ³       PSR7Streams.rst
+    ³       ³       StreamOutput.rst
+    ³       ³       Symfony.rst
+    ³       ³       Varnish.rst
+    ³       ³       
+    ³       ÃÄÄÄsrc
+    ³       ³   ³   CentralDirectoryFileHeader.php
+    ³       ³   ³   CompressionMethod.php
+    ³       ³   ³   DataDescriptor.php
+    ³       ³   ³   EndOfCentralDirectory.php
+    ³       ³   ³   Exception.php
+    ³       ³   ³   File.php
+    ³       ³   ³   GeneralPurposeBitFlag.php
+    ³       ³   ³   LocalFileHeader.php
+    ³       ³   ³   OperationMode.php
+    ³       ³   ³   PackField.php
+    ³       ³   ³   Time.php
+    ³       ³   ³   Version.php
+    ³       ³   ³   ZipStream.php
+    ³       ³   ³   
+    ³       ³   ÃÄÄÄException
+    ³       ³   ³       DosTimeOverflowException.php
+    ³       ³   ³       FileNotFoundException.php
+    ³       ³   ³       FileNotReadableException.php
+    ³       ³   ³       FileSizeIncorrectException.php
+    ³       ³   ³       OverflowException.php
+    ³       ³   ³       ResourceActionException.php
+    ³       ³   ³       SimulationFileUnknownException.php
+    ³       ³   ³       StreamNotReadableException.php
+    ³       ³   ³       StreamNotSeekableException.php
+    ³       ³   ³       
+    ³       ³   ÃÄÄÄZip64
+    ³       ³   ³       DataDescriptor.php
+    ³       ³   ³       EndOfCentralDirectory.php
+    ³       ³   ³       EndOfCentralDirectoryLocator.php
+    ³       ³   ³       ExtendedInformationExtraField.php
+    ³       ³   ³       
+    ³       ³   ÀÄÄÄZs
+    ³       ³           ExtendedInformationExtraField.php
+    ³       ³           
+    ³       ÀÄÄÄtest
+    ³           ³   Assertions.php
+    ³           ³   bootstrap.php
+    ³           ³   CentralDirectoryFileHeaderTest.php
+    ³           ³   DataDescriptorTest.php
+    ³           ³   EndlessCycleStream.php
+    ³           ³   EndOfCentralDirectoryTest.php
+    ³           ³   FaultInjectionResource.php
+    ³           ³   LocalFileHeaderTest.php
+    ³           ³   PackFieldTest.php
+    ³           ³   ResourceStream.php
+    ³           ³   Tempfile.php
+    ³           ³   TimeTest.php
+    ³           ³   Util.php
+    ³           ³   ZipStreamTest.php
+    ³           ³   
+    ³           ÃÄÄÄZip64
+    ³           ³       DataDescriptorTest.php
+    ³           ³       EndOfCentralDirectoryLocatorTest.php
+    ³           ³       EndOfCentralDirectoryTest.php
+    ³           ³       ExtendedInformationExtraFieldTest.php
+    ³           ³       
+    ³           ÀÄÄÄZs
+    ³                   ExtendedInformationExtraFieldTest.php
+    ³                   
+    ÃÄÄÄmarkbaker
+    ³   ÃÄÄÄcomplex
+    ³   ³   ³   composer.json
+    ³   ³   ³   license.md
+    ³   ³   ³   README.md
+    ³   ³   ³   
+    ³   ³   ÃÄÄÄ.github
+    ³   ³   ³   ÀÄÄÄworkflows
+    ³   ³   ³           main.yml
+    ³   ³   ³           
+    ³   ³   ÃÄÄÄclasses
+    ³   ³   ³   ÀÄÄÄsrc
+    ³   ³   ³           Complex.php
+    ³   ³   ³           Exception.php
+    ³   ³   ³           Functions.php
+    ³   ³   ³           Operations.php
+    ³   ³   ³           
+    ³   ³   ÀÄÄÄexamples
+    ³   ³           complexTest.php
+    ³   ³           testFunctions.php
+    ³   ³           testOperations.php
+    ³   ³           
+    ³   ÀÄÄÄmatrix
+    ³       ³   buildPhar.php
+    ³       ³   composer.json
+    ³       ³   infection.json.dist
+    ³       ³   license.md
+    ³       ³   phpstan.neon
+    ³       ³   README.md
+    ³       ³   
+    ³       ÃÄÄÄ.github
+    ³       ³   ÀÄÄÄworkflows
+    ³       ³           main.yaml
+    ³       ³           
+    ³       ÃÄÄÄclasses
+    ³       ³   ÀÄÄÄsrc
+    ³       ³       ³   Builder.php
+    ³       ³       ³   Div0Exception.php
+    ³       ³       ³   Exception.php
+    ³       ³       ³   Functions.php
+    ³       ³       ³   Matrix.php
+    ³       ³       ³   Operations.php
+    ³       ³       ³   
+    ³       ³       ÃÄÄÄDecomposition
+    ³       ³       ³       Decomposition.php
+    ³       ³       ³       LU.php
+    ³       ³       ³       QR.php
+    ³       ³       ³       
+    ³       ³       ÀÄÄÄOperators
+    ³       ³               Addition.php
+    ³       ³               DirectSum.php
+    ³       ³               Division.php
+    ³       ³               Multiplication.php
+    ³       ³               Operator.php
+    ³       ³               Subtraction.php
+    ³       ³               
+    ³       ÀÄÄÄexamples
+    ³               test.php
+    ³               
+    ÃÄÄÄmorilog
+    ³   ÀÄÄÄjalali
+    ³       ³   .gitignore
+    ³       ³   .travis.yml
+    ³       ³   composer.json
+    ³       ³   LICENSE
+    ³       ³   phpunit.xml
+    ³       ³   README.md
+    ³       ³   
+    ³       ÃÄÄÄ.github
+    ³       ³   ³   FUNDING.yml
+    ³       ³   ³   
+    ³       ³   ÀÄÄÄworkflows
+    ³       ³           tests.yml
+    ³       ³           
+    ³       ÃÄÄÄsrc
+    ³       ³       CalendarUtils.php
+    ³       ³       Converter.php
+    ³       ³       helpers.php
+    ³       ³       Jalalian.php
+    ³       ³       
+    ³       ÀÄÄÄtests
+    ³               CalendarUtilsTest.php
+    ³               HelperTest.php
+    ³               JalalianTest.php
+    ³               
+    ÃÄÄÄnesbot
+    ³   ÀÄÄÄcarbon
+    ³       ³   .phpstorm.meta.php
+    ³       ³   composer.json
+    ³       ³   extension.neon
+    ³       ³   LICENSE
+    ³       ³   readme.md
+    ³       ³   sponsors.php
+    ³       ³   
+    ³       ÃÄÄÄbin
+    ³       ³       carbon
+    ³       ³       carbon.bat
+    ³       ³       
+    ³       ÃÄÄÄlazy
+    ³       ³   ÀÄÄÄCarbon
+    ³       ³       ³   ProtectedDatePeriod.php
+    ³       ³       ³   TranslatorStrongType.php
+    ³       ³       ³   TranslatorWeakType.php
+    ³       ³       ³   UnprotectedDatePeriod.php
+    ³       ³       ³   
+    ³       ³       ÀÄÄÄMessageFormatter
+    ³       ³               MessageFormatterMapperStrongType.php
+    ³       ³               MessageFormatterMapperWeakType.php
+    ³       ³               
+    ³       ÀÄÄÄsrc
+    ³           ÀÄÄÄCarbon
+    ³               ³   AbstractTranslator.php
+    ³               ³   Callback.php
+    ³               ³   Carbon.php
+    ³               ³   CarbonConverterInterface.php
+    ³               ³   CarbonImmutable.php
+    ³               ³   CarbonInterface.php
+    ³               ³   CarbonInterval.php
+    ³               ³   CarbonPeriod.php
+    ³               ³   CarbonPeriodImmutable.php
+    ³               ³   CarbonTimeZone.php
+    ³               ³   Factory.php
+    ³               ³   FactoryImmutable.php
+    ³               ³   Language.php
+    ³               ³   Month.php
+    ³               ³   Translator.php
+    ³               ³   TranslatorImmutable.php
+    ³               ³   TranslatorStrongTypeInterface.php
+    ³               ³   Unit.php
+    ³               ³   WeekDay.php
+    ³               ³   WrapperClock.php
+    ³               ³   
+    ³               ÃÄÄÄCli
+    ³               ³       Invoker.php
+    ³               ³       
+    ³               ÃÄÄÄExceptions
+    ³               ³       BadComparisonUnitException.php
+    ³               ³       BadFluentConstructorException.php
+    ³               ³       BadFluentSetterException.php
+    ³               ³       BadMethodCallException.php
+    ³               ³       EndLessPeriodException.php
+    ³               ³       Exception.php
+    ³               ³       ImmutableException.php
+    ³               ³       InvalidArgumentException.php
+    ³               ³       InvalidCastException.php
+    ³               ³       InvalidDateException.php
+    ³               ³       InvalidFormatException.php
+    ³               ³       InvalidIntervalException.php
+    ³               ³       InvalidPeriodDateException.php
+    ³               ³       InvalidPeriodParameterException.php
+    ³               ³       InvalidTimeZoneException.php
+    ³               ³       InvalidTypeException.php
+    ³               ³       NotACarbonClassException.php
+    ³               ³       NotAPeriodException.php
+    ³               ³       NotLocaleAwareException.php
+    ³               ³       OutOfRangeException.php
+    ³               ³       ParseErrorException.php
+    ³               ³       RuntimeException.php
+    ³               ³       UnitException.php
+    ³               ³       UnitNotConfiguredException.php
+    ³               ³       UnknownGetterException.php
+    ³               ³       UnknownMethodException.php
+    ³               ³       UnknownSetterException.php
+    ³               ³       UnknownUnitException.php
+    ³               ³       UnreachableException.php
+    ³               ³       UnsupportedUnitException.php
+    ³               ³       
+    ³               ÃÄÄÄLang
+    ³               ³       aa.php
+    ³               ³       aa_DJ.php
+    ³               ³       aa_ER.php
+    ³               ³       aa_ER@saaho.php
+    ³               ³       aa_ET.php
+    ³               ³       af.php
+    ³               ³       af_NA.php
+    ³               ³       af_ZA.php
+    ³               ³       agq.php
+    ³               ³       agr.php
+    ³               ³       agr_PE.php
+    ³               ³       ak.php
+    ³               ³       ak_GH.php
+    ³               ³       am.php
+    ³               ³       am_ET.php
+    ³               ³       an.php
+    ³               ³       anp.php
+    ³               ³       anp_IN.php
+    ³               ³       an_ES.php
+    ³               ³       ar.php
+    ³               ³       ar_AE.php
+    ³               ³       ar_BH.php
+    ³               ³       ar_DJ.php
+    ³               ³       ar_DZ.php
+    ³               ³       ar_EG.php
+    ³               ³       ar_EH.php
+    ³               ³       ar_ER.php
+    ³               ³       ar_IL.php
+    ³               ³       ar_IN.php
+    ³               ³       ar_IQ.php
+    ³               ³       ar_JO.php
+    ³               ³       ar_KM.php
+    ³               ³       ar_KW.php
+    ³               ³       ar_LB.php
+    ³               ³       ar_LY.php
+    ³               ³       ar_MA.php
+    ³               ³       ar_MR.php
+    ³               ³       ar_OM.php
+    ³               ³       ar_PS.php
+    ³               ³       ar_QA.php
+    ³               ³       ar_SA.php
+    ³               ³       ar_SD.php
+    ³               ³       ar_Shakl.php
+    ³               ³       ar_SO.php
+    ³               ³       ar_SS.php
+    ³               ³       ar_SY.php
+    ³               ³       ar_TD.php
+    ³               ³       ar_TN.php
+    ³               ³       ar_YE.php
+    ³               ³       as.php
+    ³               ³       asa.php
+    ³               ³       ast.php
+    ³               ³       ast_ES.php
+    ³               ³       as_IN.php
+    ³               ³       ayc.php
+    ³               ³       ayc_PE.php
+    ³               ³       az.php
+    ³               ³       az_AZ.php
+    ³               ³       az_Cyrl.php
+    ³               ³       az_IR.php
+    ³               ³       az_Latn.php
+    ³               ³       bas.php
+    ³               ³       be.php
+    ³               ³       bem.php
+    ³               ³       bem_ZM.php
+    ³               ³       ber.php
+    ³               ³       ber_DZ.php
+    ³               ³       ber_MA.php
+    ³               ³       bez.php
+    ³               ³       be_BY.php
+    ³               ³       be_BY@latin.php
+    ³               ³       bg.php
+    ³               ³       bg_BG.php
+    ³               ³       bhb.php
+    ³               ³       bhb_IN.php
+    ³               ³       bho.php
+    ³               ³       bho_IN.php
+    ³               ³       bi.php
+    ³               ³       bi_VU.php
+    ³               ³       bm.php
+    ³               ³       bn.php
+    ³               ³       bn_BD.php
+    ³               ³       bn_IN.php
+    ³               ³       bo.php
+    ³               ³       bo_CN.php
+    ³               ³       bo_IN.php
+    ³               ³       br.php
+    ³               ³       brx.php
+    ³               ³       brx_IN.php
+    ³               ³       br_FR.php
+    ³               ³       bs.php
+    ³               ³       bs_BA.php
+    ³               ³       bs_Cyrl.php
+    ³               ³       bs_Latn.php
+    ³               ³       byn.php
+    ³               ³       byn_ER.php
+    ³               ³       ca.php
+    ³               ³       ca_AD.php
+    ³               ³       ca_ES.php
+    ³               ³       ca_ES_Valencia.php
+    ³               ³       ca_FR.php
+    ³               ³       ca_IT.php
+    ³               ³       ccp.php
+    ³               ³       ccp_IN.php
+    ³               ³       ce.php
+    ³               ³       ce_RU.php
+    ³               ³       cgg.php
+    ³               ³       chr.php
+    ³               ³       chr_US.php
+    ³               ³       ckb.php
+    ³               ³       cmn.php
+    ³               ³       cmn_TW.php
+    ³               ³       crh.php
+    ³               ³       crh_UA.php
+    ³               ³       cs.php
+    ³               ³       csb.php
+    ³               ³       csb_PL.php
+    ³               ³       cs_CZ.php
+    ³               ³       cu.php
+    ³               ³       cv.php
+    ³               ³       cv_RU.php
+    ³               ³       cy.php
+    ³               ³       cy_GB.php
+    ³               ³       da.php
+    ³               ³       dav.php
+    ³               ³       da_DK.php
+    ³               ³       da_GL.php
+    ³               ³       de.php
+    ³               ³       de_AT.php
+    ³               ³       de_BE.php
+    ³               ³       de_CH.php
+    ³               ³       de_DE.php
+    ³               ³       de_IT.php
+    ³               ³       de_LI.php
+    ³               ³       de_LU.php
+    ³               ³       dje.php
+    ³               ³       doi.php
+    ³               ³       doi_IN.php
+    ³               ³       dsb.php
+    ³               ³       dsb_DE.php
+    ³               ³       dua.php
+    ³               ³       dv.php
+    ³               ³       dv_MV.php
+    ³               ³       dyo.php
+    ³               ³       dz.php
+    ³               ³       dz_BT.php
+    ³               ³       ebu.php
+    ³               ³       ee.php
+    ³               ³       ee_TG.php
+    ³               ³       el.php
+    ³               ³       el_CY.php
+    ³               ³       el_GR.php
+    ³               ³       en.php
+    ³               ³       en_001.php
+    ³               ³       en_150.php
+    ³               ³       en_AG.php
+    ³               ³       en_AI.php
+    ³               ³       en_AS.php
+    ³               ³       en_AT.php
+    ³               ³       en_AU.php
+    ³               ³       en_BB.php
+    ³               ³       en_BE.php
+    ³               ³       en_BI.php
+    ³               ³       en_BM.php
+    ³               ³       en_BS.php
+    ³               ³       en_BW.php
+    ³               ³       en_BZ.php
+    ³               ³       en_CA.php
+    ³               ³       en_CC.php
+    ³               ³       en_CH.php
+    ³               ³       en_CK.php
+    ³               ³       en_CM.php
+    ³               ³       en_CX.php
+    ³               ³       en_CY.php
+    ³               ³       en_DE.php
+    ³               ³       en_DG.php
+    ³               ³       en_DK.php
+    ³               ³       en_DM.php
+    ³               ³       en_ER.php
+    ³               ³       en_FI.php
+    ³               ³       en_FJ.php
+    ³               ³       en_FK.php
+    ³               ³       en_FM.php
+    ³               ³       en_GB.php
+    ³               ³       en_GD.php
+    ³               ³       en_GG.php
+    ³               ³       en_GH.php
+    ³               ³       en_GI.php
+    ³               ³       en_GM.php
+    ³               ³       en_GU.php
+    ³               ³       en_GY.php
+    ³               ³       en_HK.php
+    ³               ³       en_IE.php
+    ³               ³       en_IL.php
+    ³               ³       en_IM.php
+    ³               ³       en_IN.php
+    ³               ³       en_IO.php
+    ³               ³       en_ISO.php
+    ³               ³       en_JE.php
+    ³               ³       en_JM.php
+    ³               ³       en_KE.php
+    ³               ³       en_KI.php
+    ³               ³       en_KN.php
+    ³               ³       en_KY.php
+    ³               ³       en_LC.php
+    ³               ³       en_LR.php
+    ³               ³       en_LS.php
+    ³               ³       en_MG.php
+    ³               ³       en_MH.php
+    ³               ³       en_MO.php
+    ³               ³       en_MP.php
+    ³               ³       en_MS.php
+    ³               ³       en_MT.php
+    ³               ³       en_MU.php
+    ³               ³       en_MW.php
+    ³               ³       en_MY.php
+    ³               ³       en_NA.php
+    ³               ³       en_NF.php
+    ³               ³       en_NG.php
+    ³               ³       en_NL.php
+    ³               ³       en_NR.php
+    ³               ³       en_NU.php
+    ³               ³       en_NZ.php
+    ³               ³       en_PG.php
+    ³               ³       en_PH.php
+    ³               ³       en_PK.php
+    ³               ³       en_PN.php
+    ³               ³       en_PR.php
+    ³               ³       en_PW.php
+    ³               ³       en_RW.php
+    ³               ³       en_SB.php
+    ³               ³       en_SC.php
+    ³               ³       en_SD.php
+    ³               ³       en_SE.php
+    ³               ³       en_SG.php
+    ³               ³       en_SH.php
+    ³               ³       en_SI.php
+    ³               ³       en_SL.php
+    ³               ³       en_SS.php
+    ³               ³       en_SX.php
+    ³               ³       en_SZ.php
+    ³               ³       en_TC.php
+    ³               ³       en_TK.php
+    ³               ³       en_TO.php
+    ³               ³       en_TT.php
+    ³               ³       en_TV.php
+    ³               ³       en_TZ.php
+    ³               ³       en_UG.php
+    ³               ³       en_UM.php
+    ³               ³       en_US.php
+    ³               ³       en_US_Posix.php
+    ³               ³       en_VC.php
+    ³               ³       en_VG.php
+    ³               ³       en_VI.php
+    ³               ³       en_VU.php
+    ³               ³       en_WS.php
+    ³               ³       en_ZA.php
+    ³               ³       en_ZM.php
+    ³               ³       en_ZW.php
+    ³               ³       eo.php
+    ³               ³       es.php
+    ³               ³       es_419.php
+    ³               ³       es_AR.php
+    ³               ³       es_BO.php
+    ³               ³       es_BR.php
+    ³               ³       es_BZ.php
+    ³               ³       es_CL.php
+    ³               ³       es_CO.php
+    ³               ³       es_CR.php
+    ³               ³       es_CU.php
+    ³               ³       es_DO.php
+    ³               ³       es_EA.php
+    ³               ³       es_EC.php
+    ³               ³       es_ES.php
+    ³               ³       es_GQ.php
+    ³               ³       es_GT.php
+    ³               ³       es_HN.php
+    ³               ³       es_IC.php
+    ³               ³       es_MX.php
+    ³               ³       es_NI.php
+    ³               ³       es_PA.php
+    ³               ³       es_PE.php
+    ³               ³       es_PH.php
+    ³               ³       es_PR.php
+    ³               ³       es_PY.php
+    ³               ³       es_SV.php
+    ³               ³       es_US.php
+    ³               ³       es_UY.php
+    ³               ³       es_VE.php
+    ³               ³       et.php
+    ³               ³       et_EE.php
+    ³               ³       eu.php
+    ³               ³       eu_ES.php
+    ³               ³       ewo.php
+    ³               ³       fa.php
+    ³               ³       fa_AF.php
+    ³               ³       fa_IR.php
+    ³               ³       ff.php
+    ³               ³       ff_CM.php
+    ³               ³       ff_GN.php
+    ³               ³       ff_MR.php
+    ³               ³       ff_SN.php
+    ³               ³       fi.php
+    ³               ³       fil.php
+    ³               ³       fil_PH.php
+    ³               ³       fi_FI.php
+    ³               ³       fo.php
+    ³               ³       fo_DK.php
+    ³               ³       fo_FO.php
+    ³               ³       fr.php
+    ³               ³       fr_BE.php
+    ³               ³       fr_BF.php
+    ³               ³       fr_BI.php
+    ³               ³       fr_BJ.php
+    ³               ³       fr_BL.php
+    ³               ³       fr_CA.php
+    ³               ³       fr_CD.php
+    ³               ³       fr_CF.php
+    ³               ³       fr_CG.php
+    ³               ³       fr_CH.php
+    ³               ³       fr_CI.php
+    ³               ³       fr_CM.php
+    ³               ³       fr_DJ.php
+    ³               ³       fr_DZ.php
+    ³               ³       fr_FR.php
+    ³               ³       fr_GA.php
+    ³               ³       fr_GF.php
+    ³               ³       fr_GN.php
+    ³               ³       fr_GP.php
+    ³               ³       fr_GQ.php
+    ³               ³       fr_HT.php
+    ³               ³       fr_KM.php
+    ³               ³       fr_LU.php
+    ³               ³       fr_MA.php
+    ³               ³       fr_MC.php
+    ³               ³       fr_MF.php
+    ³               ³       fr_MG.php
+    ³               ³       fr_ML.php
+    ³               ³       fr_MQ.php
+    ³               ³       fr_MR.php
+    ³               ³       fr_MU.php
+    ³               ³       fr_NC.php
+    ³               ³       fr_NE.php
+    ³               ³       fr_PF.php
+    ³               ³       fr_PM.php
+    ³               ³       fr_RE.php
+    ³               ³       fr_RW.php
+    ³               ³       fr_SC.php
+    ³               ³       fr_SN.php
+    ³               ³       fr_SY.php
+    ³               ³       fr_TD.php
+    ³               ³       fr_TG.php
+    ³               ³       fr_TN.php
+    ³               ³       fr_VU.php
+    ³               ³       fr_WF.php
+    ³               ³       fr_YT.php
+    ³               ³       fur.php
+    ³               ³       fur_IT.php
+    ³               ³       fy.php
+    ³               ³       fy_DE.php
+    ³               ³       fy_NL.php
+    ³               ³       ga.php
+    ³               ³       ga_IE.php
+    ³               ³       gd.php
+    ³               ³       gd_GB.php
+    ³               ³       gez.php
+    ³               ³       gez_ER.php
+    ³               ³       gez_ET.php
+    ³               ³       gl.php
+    ³               ³       gl_ES.php
+    ³               ³       gom.php
+    ³               ³       gom_Latn.php
+    ³               ³       gsw.php
+    ³               ³       gsw_CH.php
+    ³               ³       gsw_FR.php
+    ³               ³       gsw_LI.php
+    ³               ³       gu.php
+    ³               ³       guz.php
+    ³               ³       gu_IN.php
+    ³               ³       gv.php
+    ³               ³       gv_GB.php
+    ³               ³       ha.php
+    ³               ³       hak.php
+    ³               ³       hak_TW.php
+    ³               ³       haw.php
+    ³               ³       ha_GH.php
+    ³               ³       ha_NE.php
+    ³               ³       ha_NG.php
+    ³               ³       he.php
+    ³               ³       he_IL.php
+    ³               ³       hi.php
+    ³               ³       hif.php
+    ³               ³       hif_FJ.php
+    ³               ³       hi_IN.php
+    ³               ³       hne.php
+    ³               ³       hne_IN.php
+    ³               ³       hr.php
+    ³               ³       hr_BA.php
+    ³               ³       hr_HR.php
+    ³               ³       hsb.php
+    ³               ³       hsb_DE.php
+    ³               ³       ht.php
+    ³               ³       ht_HT.php
+    ³               ³       hu.php
+    ³               ³       hu_HU.php
+    ³               ³       hy.php
+    ³               ³       hy_AM.php
+    ³               ³       i18n.php
+    ³               ³       ia.php
+    ³               ³       ia_FR.php
+    ³               ³       id.php
+    ³               ³       id_ID.php
+    ³               ³       ig.php
+    ³               ³       ig_NG.php
+    ³               ³       ii.php
+    ³               ³       ik.php
+    ³               ³       ik_CA.php
+    ³               ³       in.php
+    ³               ³       is.php
+    ³               ³       is_IS.php
+    ³               ³       it.php
+    ³               ³       it_CH.php
+    ³               ³       it_IT.php
+    ³               ³       it_SM.php
+    ³               ³       it_VA.php
+    ³               ³       iu.php
+    ³               ³       iu_CA.php
+    ³               ³       iw.php
+    ³               ³       ja.php
+    ³               ³       ja_JP.php
+    ³               ³       jgo.php
+    ³               ³       jmc.php
+    ³               ³       jv.php
+    ³               ³       ka.php
+    ³               ³       kab.php
+    ³               ³       kab_DZ.php
+    ³               ³       kam.php
+    ³               ³       ka_GE.php
+    ³               ³       kde.php
+    ³               ³       kea.php
+    ³               ³       khq.php
+    ³               ³       ki.php
+    ³               ³       kk.php
+    ³               ³       kkj.php
+    ³               ³       kk_KZ.php
+    ³               ³       kl.php
+    ³               ³       kln.php
+    ³               ³       kl_GL.php
+    ³               ³       km.php
+    ³               ³       km_KH.php
+    ³               ³       kn.php
+    ³               ³       kn_IN.php
+    ³               ³       ko.php
+    ³               ³       kok.php
+    ³               ³       kok_IN.php
+    ³               ³       ko_KP.php
+    ³               ³       ko_KR.php
+    ³               ³       ks.php
+    ³               ³       ksb.php
+    ³               ³       ksf.php
+    ³               ³       ksh.php
+    ³               ³       ks_IN.php
+    ³               ³       ks_IN@devanagari.php
+    ³               ³       ku.php
+    ³               ³       ku_TR.php
+    ³               ³       kw.php
+    ³               ³       kw_GB.php
+    ³               ³       ky.php
+    ³               ³       ky_KG.php
+    ³               ³       lag.php
+    ³               ³       lb.php
+    ³               ³       lb_LU.php
+    ³               ³       lg.php
+    ³               ³       lg_UG.php
+    ³               ³       li.php
+    ³               ³       lij.php
+    ³               ³       lij_IT.php
+    ³               ³       li_NL.php
+    ³               ³       lkt.php
+    ³               ³       ln.php
+    ³               ³       ln_AO.php
+    ³               ³       ln_CD.php
+    ³               ³       ln_CF.php
+    ³               ³       ln_CG.php
+    ³               ³       lo.php
+    ³               ³       lo_LA.php
+    ³               ³       lrc.php
+    ³               ³       lrc_IQ.php
+    ³               ³       lt.php
+    ³               ³       lt_LT.php
+    ³               ³       lu.php
+    ³               ³       luo.php
+    ³               ³       luy.php
+    ³               ³       lv.php
+    ³               ³       lv_LV.php
+    ³               ³       lzh.php
+    ³               ³       lzh_TW.php
+    ³               ³       mag.php
+    ³               ³       mag_IN.php
+    ³               ³       mai.php
+    ³               ³       mai_IN.php
+    ³               ³       mas.php
+    ³               ³       mas_TZ.php
+    ³               ³       mer.php
+    ³               ³       mfe.php
+    ³               ³       mfe_MU.php
+    ³               ³       mg.php
+    ³               ³       mgh.php
+    ³               ³       mgo.php
+    ³               ³       mg_MG.php
+    ³               ³       mhr.php
+    ³               ³       mhr_RU.php
+    ³               ³       mi.php
+    ³               ³       miq.php
+    ³               ³       miq_NI.php
+    ³               ³       mi_NZ.php
+    ³               ³       mjw.php
+    ³               ³       mjw_IN.php
+    ³               ³       mk.php
+    ³               ³       mk_MK.php
+    ³               ³       ml.php
+    ³               ³       ml_IN.php
+    ³               ³       mn.php
+    ³               ³       mni.php
+    ³               ³       mni_IN.php
+    ³               ³       mn_MN.php
+    ³               ³       mo.php
+    ³               ³       mr.php
+    ³               ³       mr_IN.php
+    ³               ³       ms.php
+    ³               ³       ms_BN.php
+    ³               ³       ms_MY.php
+    ³               ³       ms_SG.php
+    ³               ³       mt.php
+    ³               ³       mt_MT.php
+    ³               ³       mua.php
+    ³               ³       my.php
+    ³               ³       my_MM.php
+    ³               ³       mzn.php
+    ³               ³       nan.php
+    ³               ³       nan_TW.php
+    ³               ³       nan_TW@latin.php
+    ³               ³       naq.php
+    ³               ³       nb.php
+    ³               ³       nb_NO.php
+    ³               ³       nb_SJ.php
+    ³               ³       nd.php
+    ³               ³       nds.php
+    ³               ³       nds_DE.php
+    ³               ³       nds_NL.php
+    ³               ³       ne.php
+    ³               ³       ne_IN.php
+    ³               ³       ne_NP.php
+    ³               ³       nhn.php
+    ³               ³       nhn_MX.php
+    ³               ³       niu.php
+    ³               ³       niu_NU.php
+    ³               ³       nl.php
+    ³               ³       nl_AW.php
+    ³               ³       nl_BE.php
+    ³               ³       nl_BQ.php
+    ³               ³       nl_CW.php
+    ³               ³       nl_NL.php
+    ³               ³       nl_SR.php
+    ³               ³       nl_SX.php
+    ³               ³       nmg.php
+    ³               ³       nn.php
+    ³               ³       nnh.php
+    ³               ³       nn_NO.php
+    ³               ³       no.php
+    ³               ³       nr.php
+    ³               ³       nr_ZA.php
+    ³               ³       nso.php
+    ³               ³       nso_ZA.php
+    ³               ³       nus.php
+    ³               ³       nyn.php
+    ³               ³       oc.php
+    ³               ³       oc_FR.php
+    ³               ³       om.php
+    ³               ³       om_ET.php
+    ³               ³       om_KE.php
+    ³               ³       or.php
+    ³               ³       or_IN.php
+    ³               ³       os.php
+    ³               ³       os_RU.php
+    ³               ³       pa.php
+    ³               ³       pap.php
+    ³               ³       pap_AW.php
+    ³               ³       pap_CW.php
+    ³               ³       pa_Arab.php
+    ³               ³       pa_Guru.php
+    ³               ³       pa_IN.php
+    ³               ³       pa_PK.php
+    ³               ³       pl.php
+    ³               ³       pl_PL.php
+    ³               ³       prg.php
+    ³               ³       ps.php
+    ³               ³       ps_AF.php
+    ³               ³       pt.php
+    ³               ³       pt_AO.php
+    ³               ³       pt_BR.php
+    ³               ³       pt_CH.php
+    ³               ³       pt_CV.php
+    ³               ³       pt_GQ.php
+    ³               ³       pt_GW.php
+    ³               ³       pt_LU.php
+    ³               ³       pt_MO.php
+    ³               ³       pt_MZ.php
+    ³               ³       pt_PT.php
+    ³               ³       pt_ST.php
+    ³               ³       pt_TL.php
+    ³               ³       qu.php
+    ³               ³       quz.php
+    ³               ³       quz_PE.php
+    ³               ³       qu_BO.php
+    ³               ³       qu_EC.php
+    ³               ³       raj.php
+    ³               ³       raj_IN.php
+    ³               ³       rm.php
+    ³               ³       rn.php
+    ³               ³       ro.php
+    ³               ³       rof.php
+    ³               ³       ro_MD.php
+    ³               ³       ro_RO.php
+    ³               ³       ru.php
+    ³               ³       ru_BY.php
+    ³               ³       ru_KG.php
+    ³               ³       ru_KZ.php
+    ³               ³       ru_MD.php
+    ³               ³       ru_RU.php
+    ³               ³       ru_UA.php
+    ³               ³       rw.php
+    ³               ³       rwk.php
+    ³               ³       rw_RW.php
+    ³               ³       sa.php
+    ³               ³       sah.php
+    ³               ³       sah_RU.php
+    ³               ³       saq.php
+    ³               ³       sat.php
+    ³               ³       sat_IN.php
+    ³               ³       sa_IN.php
+    ³               ³       sbp.php
+    ³               ³       sc.php
+    ³               ³       sc_IT.php
+    ³               ³       sd.php
+    ³               ³       sd_IN.php
+    ³               ³       sd_IN@devanagari.php
+    ³               ³       se.php
+    ³               ³       seh.php
+    ³               ³       ses.php
+    ³               ³       se_FI.php
+    ³               ³       se_NO.php
+    ³               ³       se_SE.php
+    ³               ³       sg.php
+    ³               ³       sgs.php
+    ³               ³       sgs_LT.php
+    ³               ³       sh.php
+    ³               ³       shi.php
+    ³               ³       shi_Latn.php
+    ³               ³       shi_Tfng.php
+    ³               ³       shn.php
+    ³               ³       shn_MM.php
+    ³               ³       shs.php
+    ³               ³       shs_CA.php
+    ³               ³       si.php
+    ³               ³       sid.php
+    ³               ³       sid_ET.php
+    ³               ³       si_LK.php
+    ³               ³       sk.php
+    ³               ³       sk_SK.php
+    ³               ³       sl.php
+    ³               ³       sl_SI.php
+    ³               ³       sm.php
+    ³               ³       smn.php
+    ³               ³       sm_WS.php
+    ³               ³       sn.php
+    ³               ³       so.php
+    ³               ³       so_DJ.php
+    ³               ³       so_ET.php
+    ³               ³       so_KE.php
+    ³               ³       so_SO.php
+    ³               ³       sq.php
+    ³               ³       sq_AL.php
+    ³               ³       sq_MK.php
+    ³               ³       sq_XK.php
+    ³               ³       sr.php
+    ³               ³       sr_Cyrl.php
+    ³               ³       sr_Cyrl_BA.php
+    ³               ³       sr_Cyrl_ME.php
+    ³               ³       sr_Cyrl_XK.php
+    ³               ³       sr_Latn.php
+    ³               ³       sr_Latn_BA.php
+    ³               ³       sr_Latn_ME.php
+    ³               ³       sr_Latn_XK.php
+    ³               ³       sr_ME.php
+    ³               ³       sr_RS.php
+    ³               ³       sr_RS@latin.php
+    ³               ³       ss.php
+    ³               ³       ss_ZA.php
+    ³               ³       st.php
+    ³               ³       st_ZA.php
+    ³               ³       sv.php
+    ³               ³       sv_AX.php
+    ³               ³       sv_FI.php
+    ³               ³       sv_SE.php
+    ³               ³       sw.php
+    ³               ³       sw_CD.php
+    ³               ³       sw_KE.php
+    ³               ³       sw_TZ.php
+    ³               ³       sw_UG.php
+    ³               ³       szl.php
+    ³               ³       szl_PL.php
+    ³               ³       ta.php
+    ³               ³       ta_IN.php
+    ³               ³       ta_LK.php
+    ³               ³       ta_MY.php
+    ³               ³       ta_SG.php
+    ³               ³       tcy.php
+    ³               ³       tcy_IN.php
+    ³               ³       te.php
+    ³               ³       teo.php
+    ³               ³       teo_KE.php
+    ³               ³       tet.php
+    ³               ³       te_IN.php
+    ³               ³       tg.php
+    ³               ³       tg_TJ.php
+    ³               ³       th.php
+    ³               ³       the.php
+    ³               ³       the_NP.php
+    ³               ³       th_TH.php
+    ³               ³       ti.php
+    ³               ³       tig.php
+    ³               ³       tig_ER.php
+    ³               ³       ti_ER.php
+    ³               ³       ti_ET.php
+    ³               ³       tk.php
+    ³               ³       tk_TM.php
+    ³               ³       tl.php
+    ³               ³       tlh.php
+    ³               ³       tl_PH.php
+    ³               ³       tn.php
+    ³               ³       tn_ZA.php
+    ³               ³       to.php
+    ³               ³       to_TO.php
+    ³               ³       tpi.php
+    ³               ³       tpi_PG.php
+    ³               ³       tr.php
+    ³               ³       tr_CY.php
+    ³               ³       tr_TR.php
+    ³               ³       ts.php
+    ³               ³       ts_ZA.php
+    ³               ³       tt.php
+    ³               ³       tt_RU.php
+    ³               ³       tt_RU@iqtelif.php
+    ³               ³       twq.php
+    ³               ³       tzl.php
+    ³               ³       tzm.php
+    ³               ³       tzm_Latn.php
+    ³               ³       ug.php
+    ³               ³       ug_CN.php
+    ³               ³       uk.php
+    ³               ³       uk_UA.php
+    ³               ³       unm.php
+    ³               ³       unm_US.php
+    ³               ³       ur.php
+    ³               ³       ur_IN.php
+    ³               ³       ur_PK.php
+    ³               ³       uz.php
+    ³               ³       uz_Arab.php
+    ³               ³       uz_Cyrl.php
+    ³               ³       uz_Latn.php
+    ³               ³       uz_UZ.php
+    ³               ³       uz_UZ@cyrillic.php
+    ³               ³       vai.php
+    ³               ³       vai_Latn.php
+    ³               ³       vai_Vaii.php
+    ³               ³       ve.php
+    ³               ³       ve_ZA.php
+    ³               ³       vi.php
+    ³               ³       vi_VN.php
+    ³               ³       vo.php
+    ³               ³       vun.php
+    ³               ³       wa.php
+    ³               ³       wae.php
+    ³               ³       wae_CH.php
+    ³               ³       wal.php
+    ³               ³       wal_ET.php
+    ³               ³       wa_BE.php
+    ³               ³       wo.php
+    ³               ³       wo_SN.php
+    ³               ³       xh.php
+    ³               ³       xh_ZA.php
+    ³               ³       xog.php
+    ³               ³       yav.php
+    ³               ³       yi.php
+    ³               ³       yi_US.php
+    ³               ³       yo.php
+    ³               ³       yo_BJ.php
+    ³               ³       yo_NG.php
+    ³               ³       yue.php
+    ³               ³       yue_Hans.php
+    ³               ³       yue_Hant.php
+    ³               ³       yue_HK.php
+    ³               ³       yuw.php
+    ³               ³       yuw_PG.php
+    ³               ³       zgh.php
+    ³               ³       zh.php
+    ³               ³       zh_CN.php
+    ³               ³       zh_Hans.php
+    ³               ³       zh_Hans_HK.php
+    ³               ³       zh_Hans_MO.php
+    ³               ³       zh_Hans_SG.php
+    ³               ³       zh_Hant.php
+    ³               ³       zh_Hant_HK.php
+    ³               ³       zh_Hant_MO.php
+    ³               ³       zh_Hant_TW.php
+    ³               ³       zh_HK.php
+    ³               ³       zh_MO.php
+    ³               ³       zh_SG.php
+    ³               ³       zh_TW.php
+    ³               ³       zh_YUE.php
+    ³               ³       zu.php
+    ³               ³       zu_ZA.php
+    ³               ³       
+    ³               ÃÄÄÄLaravel
+    ³               ³       ServiceProvider.php
+    ³               ³       
+    ³               ÃÄÄÄList
+    ³               ³       languages.php
+    ³               ³       regions.php
+    ³               ³       
+    ³               ÃÄÄÄMessageFormatter
+    ³               ³       MessageFormatterMapper.php
+    ³               ³       
+    ³               ÃÄÄÄPHPStan
+    ³               ³       MacroExtension.php
+    ³               ³       MacroMethodReflection.php
+    ³               ³       
+    ³               ÀÄÄÄTraits
+    ³                       Boundaries.php
+    ³                       Cast.php
+    ³                       Comparison.php
+    ³                       Converter.php
+    ³                       Creator.php
+    ³                       Date.php
+    ³                       DeprecatedPeriodProperties.php
+    ³                       Difference.php
+    ³                       IntervalRounding.php
+    ³                       IntervalStep.php
+    ³                       LocalFactory.php
+    ³                       Localization.php
+    ³                       Macro.php
+    ³                       MagicParameter.php
+    ³                       Mixin.php
+    ³                       Modifiers.php
+    ³                       Mutability.php
+    ³                       ObjectInitialisation.php
+    ³                       Options.php
+    ³                       Rounding.php
+    ³                       Serialization.php
+    ³                       StaticLocalization.php
+    ³                       StaticOptions.php
+    ³                       Test.php
+    ³                       Timestamp.php
+    ³                       ToStringFormat.php
+    ³                       Units.php
+    ³                       Week.php
+    ³                       
+    ÃÄÄÄphpoffice
+    ³   ÀÄÄÄphpspreadsheet
+    ³       ³   CHANGELOG.md
+    ³       ³   composer.json
+    ³       ³   CONTRIBUTING.md
+    ³       ³   LICENSE
+    ³       ³   README.md
+    ³       ³   
+    ³       ÀÄÄÄsrc
+    ³           ÀÄÄÄPhpSpreadsheet
+    ³               ³   CellReferenceHelper.php
+    ³               ³   Comment.php
+    ³               ³   DefinedName.php
+    ³               ³   Exception.php
+    ³               ³   HashTable.php
+    ³               ³   IComparable.php
+    ³               ³   IOFactory.php
+    ³               ³   NamedFormula.php
+    ³               ³   NamedRange.php
+    ³               ³   ReferenceHelper.php
+    ³               ³   Settings.php
+    ³               ³   Spreadsheet.php
+    ³               ³   Theme.php
+    ³               ³   
+    ³               ÃÄÄÄCalculation
+    ³               ³   ³   ArrayEnabled.php
+    ³               ³   ³   BinaryComparison.php
+    ³               ³   ³   Calculation.php
+    ³               ³   ³   CalculationBase.php
+    ³               ³   ³   CalculationLocale.php
+    ³               ³   ³   Category.php
+    ³               ³   ³   Exception.php
+    ³               ³   ³   ExceptionHandler.php
+    ³               ³   ³   FormulaParser.php
+    ³               ³   ³   FormulaToken.php
+    ³               ³   ³   FunctionArray.php
+    ³               ³   ³   Functions.php
+    ³               ³   ³   
+    ³               ³   ÃÄÄÄDatabase
+    ³               ³   ³       DatabaseAbstract.php
+    ³               ³   ³       DAverage.php
+    ³               ³   ³       DCount.php
+    ³               ³   ³       DCountA.php
+    ³               ³   ³       DGet.php
+    ³               ³   ³       DMax.php
+    ³               ³   ³       DMin.php
+    ³               ³   ³       DProduct.php
+    ³               ³   ³       DStDev.php
+    ³               ³   ³       DStDevP.php
+    ³               ³   ³       DSum.php
+    ³               ³   ³       DVar.php
+    ³               ³   ³       DVarP.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄDateTimeExcel
+    ³               ³   ³       Constants.php
+    ³               ³   ³       Current.php
+    ³               ³   ³       Date.php
+    ³               ³   ³       DateParts.php
+    ³               ³   ³       DateValue.php
+    ³               ³   ³       Days.php
+    ³               ³   ³       Days360.php
+    ³               ³   ³       Difference.php
+    ³               ³   ³       Helpers.php
+    ³               ³   ³       Month.php
+    ³               ³   ³       NetworkDays.php
+    ³               ³   ³       Time.php
+    ³               ³   ³       TimeParts.php
+    ³               ³   ³       TimeValue.php
+    ³               ³   ³       Week.php
+    ³               ³   ³       WorkDay.php
+    ³               ³   ³       YearFrac.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄEngine
+    ³               ³   ³   ³   ArrayArgumentHelper.php
+    ³               ³   ³   ³   ArrayArgumentProcessor.php
+    ³               ³   ³   ³   BranchPruner.php
+    ³               ³   ³   ³   CyclicReferenceStack.php
+    ³               ³   ³   ³   FormattedNumber.php
+    ³               ³   ³   ³   Logger.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÀÄÄÄOperands
+    ³               ³   ³           Operand.php
+    ³               ³   ³           StructuredReference.php
+    ³               ³   ³           
+    ³               ³   ÃÄÄÄEngineering
+    ³               ³   ³       BesselI.php
+    ³               ³   ³       BesselJ.php
+    ³               ³   ³       BesselK.php
+    ³               ³   ³       BesselY.php
+    ³               ³   ³       BitWise.php
+    ³               ³   ³       Compare.php
+    ³               ³   ³       Complex.php
+    ³               ³   ³       ComplexFunctions.php
+    ³               ³   ³       ComplexOperations.php
+    ³               ³   ³       Constants.php
+    ³               ³   ³       ConvertBase.php
+    ³               ³   ³       ConvertBinary.php
+    ³               ³   ³       ConvertDecimal.php
+    ³               ³   ³       ConvertHex.php
+    ³               ³   ³       ConvertOctal.php
+    ³               ³   ³       ConvertUOM.php
+    ³               ³   ³       EngineeringValidations.php
+    ³               ³   ³       Erf.php
+    ³               ³   ³       ErfC.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄFinancial
+    ³               ³   ³   ³   Amortization.php
+    ³               ³   ³   ³   Constants.php
+    ³               ³   ³   ³   Coupons.php
+    ³               ³   ³   ³   Depreciation.php
+    ³               ³   ³   ³   Dollar.php
+    ³               ³   ³   ³   FinancialValidations.php
+    ³               ³   ³   ³   Helpers.php
+    ³               ³   ³   ³   InterestRate.php
+    ³               ³   ³   ³   TreasuryBill.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÃÄÄÄCashFlow
+    ³               ³   ³   ³   ³   CashFlowValidations.php
+    ³               ³   ³   ³   ³   Single.php
+    ³               ³   ³   ³   ³   
+    ³               ³   ³   ³   ÃÄÄÄConstant
+    ³               ³   ³   ³   ³   ³   Periodic.php
+    ³               ³   ³   ³   ³   ³   
+    ³               ³   ³   ³   ³   ÀÄÄÄPeriodic
+    ³               ³   ³   ³   ³           Cumulative.php
+    ³               ³   ³   ³   ³           Interest.php
+    ³               ³   ³   ³   ³           InterestAndPrincipal.php
+    ³               ³   ³   ³   ³           Payments.php
+    ³               ³   ³   ³   ³           
+    ³               ³   ³   ³   ÀÄÄÄVariable
+    ³               ³   ³   ³           NonPeriodic.php
+    ³               ³   ³   ³           Periodic.php
+    ³               ³   ³   ³           
+    ³               ³   ³   ÀÄÄÄSecurities
+    ³               ³   ³           AccruedInterest.php
+    ³               ³   ³           Price.php
+    ³               ³   ³           Rates.php
+    ³               ³   ³           SecurityValidations.php
+    ³               ³   ³           Yields.php
+    ³               ³   ³           
+    ³               ³   ÃÄÄÄInformation
+    ³               ³   ³       ErrorValue.php
+    ³               ³   ³       ExcelError.php
+    ³               ³   ³       Value.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄInternal
+    ³               ³   ³       ExcelArrayPseudoFunctions.php
+    ³               ³   ³       MakeMatrix.php
+    ³               ³   ³       WildcardMatch.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄlocale
+    ³               ³   ³   ³   Translations.xlsx
+    ³               ³   ³   ³   
+    ³               ³   ³   ÃÄÄÄbg
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄcs
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄda
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄde
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄen
+    ³               ³   ³   ³   ÀÄÄÄuk
+    ³               ³   ³   ³           config
+    ³               ³   ³   ³           
+    ³               ³   ³   ÃÄÄÄes
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄfi
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄfr
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄhu
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄit
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄnb
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄnl
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄpl
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄpt
+    ³               ³   ³   ³   ³   config
+    ³               ³   ³   ³   ³   functions
+    ³               ³   ³   ³   ³   
+    ³               ³   ³   ³   ÀÄÄÄbr
+    ³               ³   ³   ³           config
+    ³               ³   ³   ³           functions
+    ³               ³   ³   ³           
+    ³               ³   ³   ÃÄÄÄru
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÃÄÄÄsv
+    ³               ³   ³   ³       config
+    ³               ³   ³   ³       functions
+    ³               ³   ³   ³       
+    ³               ³   ³   ÀÄÄÄtr
+    ³               ³   ³           config
+    ³               ³   ³           functions
+    ³               ³   ³           
+    ³               ³   ÃÄÄÄLogical
+    ³               ³   ³       Boolean.php
+    ³               ³   ³       Conditional.php
+    ³               ³   ³       Operations.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄLookupRef
+    ³               ³   ³       Address.php
+    ³               ³   ³       ChooseRowsEtc.php
+    ³               ³   ³       ExcelMatch.php
+    ³               ³   ³       Filter.php
+    ³               ³   ³       Formula.php
+    ³               ³   ³       Helpers.php
+    ³               ³   ³       HLookup.php
+    ³               ³   ³       Hstack.php
+    ³               ³   ³       Hyperlink.php
+    ³               ³   ³       Indirect.php
+    ³               ³   ³       Lookup.php
+    ³               ³   ³       LookupBase.php
+    ³               ³   ³       LookupRefValidations.php
+    ³               ³   ³       Matrix.php
+    ³               ³   ³       Offset.php
+    ³               ³   ³       RowColumnInformation.php
+    ³               ³   ³       Selection.php
+    ³               ³   ³       Sort.php
+    ³               ³   ³       TorowTocol.php
+    ³               ³   ³       Unique.php
+    ³               ³   ³       VLookup.php
+    ³               ³   ³       Vstack.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄMathTrig
+    ³               ³   ³   ³   Absolute.php
+    ³               ³   ³   ³   Angle.php
+    ³               ³   ³   ³   Arabic.php
+    ³               ³   ³   ³   Base.php
+    ³               ³   ³   ³   Ceiling.php
+    ³               ³   ³   ³   Combinations.php
+    ³               ³   ³   ³   Exp.php
+    ³               ³   ³   ³   Factorial.php
+    ³               ³   ³   ³   Floor.php
+    ³               ³   ³   ³   Gcd.php
+    ³               ³   ³   ³   Helpers.php
+    ³               ³   ³   ³   IntClass.php
+    ³               ³   ³   ³   Lcm.php
+    ³               ³   ³   ³   Logarithms.php
+    ³               ³   ³   ³   MatrixFunctions.php
+    ³               ³   ³   ³   Operations.php
+    ³               ³   ³   ³   Random.php
+    ³               ³   ³   ³   Roman.php
+    ³               ³   ³   ³   Round.php
+    ³               ³   ³   ³   SeriesSum.php
+    ³               ³   ³   ³   Sign.php
+    ³               ³   ³   ³   Sqrt.php
+    ³               ³   ³   ³   Subtotal.php
+    ³               ³   ³   ³   Sum.php
+    ³               ³   ³   ³   SumSquares.php
+    ³               ³   ³   ³   Trunc.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÀÄÄÄTrig
+    ³               ³   ³           Cosecant.php
+    ³               ³   ³           Cosine.php
+    ³               ³   ³           Cotangent.php
+    ³               ³   ³           Secant.php
+    ³               ³   ³           Sine.php
+    ³               ³   ³           Tangent.php
+    ³               ³   ³           
+    ³               ³   ÃÄÄÄStatistical
+    ³               ³   ³   ³   AggregateBase.php
+    ³               ³   ³   ³   Averages.php
+    ³               ³   ³   ³   Conditional.php
+    ³               ³   ³   ³   Confidence.php
+    ³               ³   ³   ³   Counts.php
+    ³               ³   ³   ³   Deviations.php
+    ³               ³   ³   ³   Maximum.php
+    ³               ³   ³   ³   MaxMinBase.php
+    ³               ³   ³   ³   Minimum.php
+    ³               ³   ³   ³   Percentiles.php
+    ³               ³   ³   ³   Permutations.php
+    ³               ³   ³   ³   Size.php
+    ³               ³   ³   ³   StandardDeviations.php
+    ³               ³   ³   ³   Standardize.php
+    ³               ³   ³   ³   StatisticalValidations.php
+    ³               ³   ³   ³   Trends.php
+    ³               ³   ³   ³   VarianceBase.php
+    ³               ³   ³   ³   Variances.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÃÄÄÄAverages
+    ³               ³   ³   ³       Mean.php
+    ³               ³   ³   ³       
+    ³               ³   ³   ÀÄÄÄDistributions
+    ³               ³   ³           Beta.php
+    ³               ³   ³           Binomial.php
+    ³               ³   ³           ChiSquared.php
+    ³               ³   ³           DistributionValidations.php
+    ³               ³   ³           Exponential.php
+    ³               ³   ³           F.php
+    ³               ³   ³           Fisher.php
+    ³               ³   ³           Gamma.php
+    ³               ³   ³           GammaBase.php
+    ³               ³   ³           HyperGeometric.php
+    ³               ³   ³           LogNormal.php
+    ³               ³   ³           NewtonRaphson.php
+    ³               ³   ³           Normal.php
+    ³               ³   ³           Poisson.php
+    ³               ³   ³           StandardNormal.php
+    ³               ³   ³           StudentT.php
+    ³               ³   ³           Weibull.php
+    ³               ³   ³           
+    ³               ³   ÃÄÄÄTextData
+    ³               ³   ³       CaseConvert.php
+    ³               ³   ³       CharacterConvert.php
+    ³               ³   ³       Concatenate.php
+    ³               ³   ³       Extract.php
+    ³               ³   ³       Format.php
+    ³               ³   ³       Helpers.php
+    ³               ³   ³       Replace.php
+    ³               ³   ³       Search.php
+    ³               ³   ³       Text.php
+    ³               ³   ³       Trim.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄToken
+    ³               ³   ³       Stack.php
+    ³               ³   ³       
+    ³               ³   ÀÄÄÄWeb
+    ³               ³           Service.php
+    ³               ³           
+    ³               ÃÄÄÄCell
+    ³               ³       AddressHelper.php
+    ³               ³       AddressRange.php
+    ³               ³       AdvancedValueBinder.php
+    ³               ³       Cell.php
+    ³               ³       CellAddress.php
+    ³               ³       CellRange.php
+    ³               ³       ColumnRange.php
+    ³               ³       Coordinate.php
+    ³               ³       DataType.php
+    ³               ³       DataValidation.php
+    ³               ³       DataValidator.php
+    ³               ³       DefaultValueBinder.php
+    ³               ³       Hyperlink.php
+    ³               ³       IgnoredErrors.php
+    ³               ³       IValueBinder.php
+    ³               ³       RowRange.php
+    ³               ³       StringValueBinder.php
+    ³               ³       
+    ³               ÃÄÄÄChart
+    ³               ³   ³   Axis.php
+    ³               ³   ³   AxisText.php
+    ³               ³   ³   Chart.php
+    ³               ³   ³   ChartColor.php
+    ³               ³   ³   DataSeries.php
+    ³               ³   ³   DataSeriesValues.php
+    ³               ³   ³   Exception.php
+    ³               ³   ³   GridLines.php
+    ³               ³   ³   Layout.php
+    ³               ³   ³   Legend.php
+    ³               ³   ³   PlotArea.php
+    ³               ³   ³   Properties.php
+    ³               ³   ³   Title.php
+    ³               ³   ³   TrendLine.php
+    ³               ³   ³   
+    ³               ³   ÀÄÄÄRenderer
+    ³               ³           IRenderer.php
+    ³               ³           JpGraph.php
+    ³               ³           JpGraphRendererBase.php
+    ³               ³           MtJpGraphRenderer.php
+    ³               ³           PHP Charting Libraries.txt
+    ³               ³           
+    ³               ÃÄÄÄCollection
+    ³               ³   ³   Cells.php
+    ³               ³   ³   CellsFactory.php
+    ³               ³   ³   
+    ³               ³   ÀÄÄÄMemory
+    ³               ³           SimpleCache1.php
+    ³               ³           SimpleCache3.php
+    ³               ³           
+    ³               ÃÄÄÄDocument
+    ³               ³       Properties.php
+    ³               ³       Security.php
+    ³               ³       
+    ³               ÃÄÄÄHelper
+    ³               ³       Dimension.php
+    ³               ³       Downloader.php
+    ³               ³       Handler.php
+    ³               ³       Html.php
+    ³               ³       Sample.php
+    ³               ³       Size.php
+    ³               ³       TextGrid.php
+    ³               ³       
+    ³               ÃÄÄÄReader
+    ³               ³   ³   BaseReader.php
+    ³               ³   ³   Csv.php
+    ³               ³   ³   DefaultReadFilter.php
+    ³               ³   ³   Exception.php
+    ³               ³   ³   Gnumeric.php
+    ³               ³   ³   Html.php
+    ³               ³   ³   IReader.php
+    ³               ³   ³   IReadFilter.php
+    ³               ³   ³   Ods.php
+    ³               ³   ³   Slk.php
+    ³               ³   ³   Xls.php
+    ³               ³   ³   XlsBase.php
+    ³               ³   ³   Xlsx.php
+    ³               ³   ³   Xml.php
+    ³               ³   ³   
+    ³               ³   ÃÄÄÄCsv
+    ³               ³   ³       Delimiter.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄGnumeric
+    ³               ³   ³       PageSetup.php
+    ³               ³   ³       Properties.php
+    ³               ³   ³       Styles.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄOds
+    ³               ³   ³       AutoFilter.php
+    ³               ³   ³       BaseLoader.php
+    ³               ³   ³       DefinedNames.php
+    ³               ³   ³       FormulaTranslator.php
+    ³               ³   ³       PageSettings.php
+    ³               ³   ³       Properties.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄSecurity
+    ³               ³   ³       XmlScanner.php
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄXls
+    ³               ³   ³   ³   Biff5.php
+    ³               ³   ³   ³   Biff8.php
+    ³               ³   ³   ³   Color.php
+    ³               ³   ³   ³   ConditionalFormatting.php
+    ³               ³   ³   ³   DataValidationHelper.php
+    ³               ³   ³   ³   ErrorCode.php
+    ³               ³   ³   ³   Escher.php
+    ³               ³   ³   ³   ListFunctions.php
+    ³               ³   ³   ³   LoadSpreadsheet.php
+    ³               ³   ³   ³   Mappings.php
+    ³               ³   ³   ³   MD5.php
+    ³               ³   ³   ³   RC4.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÃÄÄÄColor
+    ³               ³   ³   ³       BIFF5.php
+    ³               ³   ³   ³       BIFF8.php
+    ³               ³   ³   ³       BuiltIn.php
+    ³               ³   ³   ³       
+    ³               ³   ³   ÀÄÄÄStyle
+    ³               ³   ³           Border.php
+    ³               ³   ³           CellAlignment.php
+    ³               ³   ³           CellFont.php
+    ³               ³   ³           FillPattern.php
+    ³               ³   ³           
+    ³               ³   ÃÄÄÄXlsx
+    ³               ³   ³       AutoFilter.php
+    ³               ³   ³       BaseParserClass.php
+    ³               ³   ³       Chart.php
+    ³               ³   ³       ColumnAndRowAttributes.php
+    ³               ³   ³       ConditionalStyles.php
+    ³               ³   ³       DataValidations.php
+    ³               ³   ³       Hyperlinks.php
+    ³               ³   ³       Namespaces.php
+    ³               ³   ³       PageSetup.php
+    ³               ³   ³       Properties.php
+    ³               ³   ³       SharedFormula.php
+    ³               ³   ³       SheetViewOptions.php
+    ³               ³   ³       SheetViews.php
+    ³               ³   ³       Styles.php
+    ³               ³   ³       TableReader.php
+    ³               ³   ³       Theme.php
+    ³               ³   ³       WorkbookView.php
+    ³               ³   ³       
+    ³               ³   ÀÄÄÄXml
+    ³               ³       ³   DataValidations.php
+    ³               ³       ³   PageSettings.php
+    ³               ³       ³   Properties.php
+    ³               ³       ³   Style.php
+    ³               ³       ³   
+    ³               ³       ÀÄÄÄStyle
+    ³               ³               Alignment.php
+    ³               ³               Border.php
+    ³               ³               Fill.php
+    ³               ³               Font.php
+    ³               ³               NumberFormat.php
+    ³               ³               StyleBase.php
+    ³               ³               
+    ³               ÃÄÄÄRichText
+    ³               ³       ITextElement.php
+    ³               ³       RichText.php
+    ³               ³       Run.php
+    ³               ³       TextElement.php
+    ³               ³       
+    ³               ÃÄÄÄShared
+    ³               ³   ³   CodePage.php
+    ³               ³   ³   Date.php
+    ³               ³   ³   Drawing.php
+    ³               ³   ³   Escher.php
+    ³               ³   ³   File.php
+    ³               ³   ³   Font.php
+    ³               ³   ³   IntOrFloat.php
+    ³               ³   ³   OLE.php
+    ³               ³   ³   OLERead.php
+    ³               ³   ³   PasswordHasher.php
+    ³               ³   ³   StringHelper.php
+    ³               ³   ³   TimeZone.php
+    ³               ³   ³   Xls.php
+    ³               ³   ³   XMLWriter.php
+    ³               ³   ³   
+    ³               ³   ÃÄÄÄEscher
+    ³               ³   ³   ³   DgContainer.php
+    ³               ³   ³   ³   DggContainer.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÃÄÄÄDgContainer
+    ³               ³   ³   ³   ³   SpgrContainer.php
+    ³               ³   ³   ³   ³   
+    ³               ³   ³   ³   ÀÄÄÄSpgrContainer
+    ³               ³   ³   ³           SpContainer.php
+    ³               ³   ³   ³           
+    ³               ³   ³   ÀÄÄÄDggContainer
+    ³               ³   ³       ³   BstoreContainer.php
+    ³               ³   ³       ³   
+    ³               ³   ³       ÀÄÄÄBstoreContainer
+    ³               ³   ³           ³   BSE.php
+    ³               ³   ³           ³   
+    ³               ³   ³           ÀÄÄÄBSE
+    ³               ³   ³                   Blip.php
+    ³               ³   ³                   
+    ³               ³   ÃÄÄÄOLE
+    ³               ³   ³   ³   ChainedBlockStream.php
+    ³               ³   ³   ³   PPS.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÀÄÄÄPPS
+    ³               ³   ³           File.php
+    ³               ³   ³           Root.php
+    ³               ³   ³           
+    ³               ³   ÀÄÄÄTrend
+    ³               ³           BestFit.php
+    ³               ³           ExponentialBestFit.php
+    ³               ³           LinearBestFit.php
+    ³               ³           LogarithmicBestFit.php
+    ³               ³           PolynomialBestFit.php
+    ³               ³           PowerBestFit.php
+    ³               ³           Trend.php
+    ³               ³           
+    ³               ÃÄÄÄStyle
+    ³               ³   ³   Alignment.php
+    ³               ³   ³   Border.php
+    ³               ³   ³   Borders.php
+    ³               ³   ³   Color.php
+    ³               ³   ³   Conditional.php
+    ³               ³   ³   Fill.php
+    ³               ³   ³   Font.php
+    ³               ³   ³   NumberFormat.php
+    ³               ³   ³   Protection.php
+    ³               ³   ³   RgbTint.php
+    ³               ³   ³   Style.php
+    ³               ³   ³   Supervisor.php
+    ³               ³   ³   
+    ³               ³   ÃÄÄÄConditionalFormatting
+    ³               ³   ³   ³   CellMatcher.php
+    ³               ³   ³   ³   CellStyleAssessor.php
+    ³               ³   ³   ³   ConditionalColorScale.php
+    ³               ³   ³   ³   ConditionalDataBar.php
+    ³               ³   ³   ³   ConditionalDataBarExtension.php
+    ³               ³   ³   ³   ConditionalFormattingRuleExtension.php
+    ³               ³   ³   ³   ConditionalFormatValueObject.php
+    ³               ³   ³   ³   StyleMerger.php
+    ³               ³   ³   ³   Wizard.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÀÄÄÄWizard
+    ³               ³   ³           Blanks.php
+    ³               ³   ³           CellValue.php
+    ³               ³   ³           DateValue.php
+    ³               ³   ³           Duplicates.php
+    ³               ³   ³           Errors.php
+    ³               ³   ³           Expression.php
+    ³               ³   ³           TextValue.php
+    ³               ³   ³           WizardAbstract.php
+    ³               ³   ³           WizardInterface.php
+    ³               ³   ³           
+    ³               ³   ÀÄÄÄNumberFormat
+    ³               ³       ³   BaseFormatter.php
+    ³               ³       ³   DateFormatter.php
+    ³               ³       ³   Formatter.php
+    ³               ³       ³   FractionFormatter.php
+    ³               ³       ³   NumberFormatter.php
+    ³               ³       ³   PercentageFormatter.php
+    ³               ³       ³   
+    ³               ³       ÀÄÄÄWizard
+    ³               ³               Accounting.php
+    ³               ³               Currency.php
+    ³               ³               CurrencyBase.php
+    ³               ³               CurrencyNegative.php
+    ³               ³               Date.php
+    ³               ³               DateTime.php
+    ³               ³               DateTimeWizard.php
+    ³               ³               Duration.php
+    ³               ³               Locale.php
+    ³               ³               Number.php
+    ³               ³               NumberBase.php
+    ³               ³               Percentage.php
+    ³               ³               Scientific.php
+    ³               ³               Time.php
+    ³               ³               Wizard.php
+    ³               ³               
+    ³               ÃÄÄÄWorksheet
+    ³               ³   ³   AutoFilter.php
+    ³               ³   ³   AutoFit.php
+    ³               ³   ³   BaseDrawing.php
+    ³               ³   ³   CellIterator.php
+    ³               ³   ³   Column.php
+    ³               ³   ³   ColumnCellIterator.php
+    ³               ³   ³   ColumnDimension.php
+    ³               ³   ³   ColumnIterator.php
+    ³               ³   ³   Dimension.php
+    ³               ³   ³   Drawing.php
+    ³               ³   ³   HeaderFooter.php
+    ³               ³   ³   HeaderFooterDrawing.php
+    ³               ³   ³   Iterator.php
+    ³               ³   ³   MemoryDrawing.php
+    ³               ³   ³   PageBreak.php
+    ³               ³   ³   PageMargins.php
+    ³               ³   ³   PageSetup.php
+    ³               ³   ³   Pane.php
+    ³               ³   ³   ProtectedRange.php
+    ³               ³   ³   Protection.php
+    ³               ³   ³   Row.php
+    ³               ³   ³   RowCellIterator.php
+    ³               ³   ³   RowDimension.php
+    ³               ³   ³   RowIterator.php
+    ³               ³   ³   SheetView.php
+    ³               ³   ³   Table.php
+    ³               ³   ³   Validations.php
+    ³               ³   ³   Worksheet.php
+    ³               ³   ³   
+    ³               ³   ÃÄÄÄAutoFilter
+    ³               ³   ³   ³   Column.php
+    ³               ³   ³   ³   
+    ³               ³   ³   ÀÄÄÄColumn
+    ³               ³   ³           Rule.php
+    ³               ³   ³           
+    ³               ³   ÃÄÄÄDrawing
+    ³               ³   ³       Shadow.php
+    ³               ³   ³       
+    ³               ³   ÀÄÄÄTable
+    ³               ³           Column.php
+    ³               ³           TableDxfsStyle.php
+    ³               ³           TableStyle.php
+    ³               ³           
+    ³               ÀÄÄÄWriter
+    ³                   ³   BaseWriter.php
+    ³                   ³   Csv.php
+    ³                   ³   Exception.php
+    ³                   ³   Html.php
+    ³                   ³   IWriter.php
+    ³                   ³   Ods.php
+    ³                   ³   Pdf.php
+    ³                   ³   Xls.php
+    ³                   ³   Xlsx.php
+    ³                   ³   ZipStream0.php
+    ³                   ³   ZipStream2.php
+    ³                   ³   ZipStream3.php
+    ³                   ³   
+    ³                   ÃÄÄÄOds
+    ³                   ³   ³   AutoFilters.php
+    ³                   ³   ³   Content.php
+    ³                   ³   ³   Formula.php
+    ³                   ³   ³   Meta.php
+    ³                   ³   ³   MetaInf.php
+    ³                   ³   ³   Mimetype.php
+    ³                   ³   ³   NamedExpressions.php
+    ³                   ³   ³   Settings.php
+    ³                   ³   ³   Styles.php
+    ³                   ³   ³   Thumbnails.php
+    ³                   ³   ³   WriterPart.php
+    ³                   ³   ³   
+    ³                   ³   ÀÄÄÄCell
+    ³                   ³           Comment.php
+    ³                   ³           Style.php
+    ³                   ³           
+    ³                   ÃÄÄÄPdf
+    ³                   ³       Dompdf.php
+    ³                   ³       Mpdf.php
+    ³                   ³       Tcpdf.php
+    ³                   ³       
+    ³                   ÃÄÄÄXls
+    ³                   ³   ³   BIFFwriter.php
+    ³                   ³   ³   CellDataValidation.php
+    ³                   ³   ³   ConditionalHelper.php
+    ³                   ³   ³   ErrorCode.php
+    ³                   ³   ³   Escher.php
+    ³                   ³   ³   Font.php
+    ³                   ³   ³   Parser.php
+    ³                   ³   ³   Workbook.php
+    ³                   ³   ³   Worksheet.php
+    ³                   ³   ³   Xf.php
+    ³                   ³   ³   
+    ³                   ³   ÀÄÄÄStyle
+    ³                   ³           CellAlignment.php
+    ³                   ³           CellBorder.php
+    ³                   ³           CellFill.php
+    ³                   ³           
+    ³                   ÀÄÄÄXlsx
+    ³                           AutoFilter.php
+    ³                           Chart.php
+    ³                           Comments.php
+    ³                           ContentTypes.php
+    ³                           DefinedNames.php
+    ³                           DocProps.php
+    ³                           Drawing.php
+    ³                           FunctionPrefix.php
+    ³                           Metadata.php
+    ³                           Rels.php
+    ³                           RelsRibbon.php
+    ³                           RelsVBA.php
+    ³                           StringTable.php
+    ³                           Style.php
+    ³                           Table.php
+    ³                           Theme.php
+    ³                           Workbook.php
+    ³                           Worksheet.php
+    ³                           WriterPart.php
+    ³                           
+    ÃÄÄÄpsr
+    ³   ÃÄÄÄclock
+    ³   ³   ³   CHANGELOG.md
+    ³   ³   ³   composer.json
+    ³   ³   ³   LICENSE
+    ³   ³   ³   README.md
+    ³   ³   ³   
+    ³   ³   ÀÄÄÄsrc
+    ³   ³           ClockInterface.php
+    ³   ³           
+    ³   ÃÄÄÄhttp-client
+    ³   ³   ³   CHANGELOG.md
+    ³   ³   ³   composer.json
+    ³   ³   ³   LICENSE
+    ³   ³   ³   README.md
+    ³   ³   ³   
+    ³   ³   ÀÄÄÄsrc
+    ³   ³           ClientExceptionInterface.php
+    ³   ³           ClientInterface.php
+    ³   ³           NetworkExceptionInterface.php
+    ³   ³           RequestExceptionInterface.php
+    ³   ³           
+    ³   ÃÄÄÄhttp-factory
+    ³   ³   ³   composer.json
+    ³   ³   ³   LICENSE
+    ³   ³   ³   README.md
+    ³   ³   ³   
+    ³   ³   ÀÄÄÄsrc
+    ³   ³           RequestFactoryInterface.php
+    ³   ³           ResponseFactoryInterface.php
+    ³   ³           ServerRequestFactoryInterface.php
+    ³   ³           StreamFactoryInterface.php
+    ³   ³           UploadedFileFactoryInterface.php
+    ³   ³           UriFactoryInterface.php
+    ³   ³           
+    ³   ÃÄÄÄhttp-message
+    ³   ³   ³   CHANGELOG.md
+    ³   ³   ³   composer.json
+    ³   ³   ³   LICENSE
+    ³   ³   ³   README.md
+    ³   ³   ³   
+    ³   ³   ÃÄÄÄdocs
+    ³   ³   ³       PSR7-Interfaces.md
+    ³   ³   ³       PSR7-Usage.md
+    ³   ³   ³       
+    ³   ³   ÀÄÄÄsrc
+    ³   ³           MessageInterface.php
+    ³   ³           RequestInterface.php
+    ³   ³           ResponseInterface.php
+    ³   ³           ServerRequestInterface.php
+    ³   ³           StreamInterface.php
+    ³   ³           UploadedFileInterface.php
+    ³   ³           UriInterface.php
+    ³   ³           
+    ³   ÀÄÄÄsimple-cache
+    ³       ³   .editorconfig
+    ³       ³   composer.json
+    ³       ³   LICENSE.md
+    ³       ³   README.md
+    ³       ³   
+    ³       ÀÄÄÄsrc
+    ³               CacheException.php
+    ³               CacheInterface.php
+    ³               InvalidArgumentException.php
+    ³               
+    ÀÄÄÄsymfony
+        ÃÄÄÄclock
+        ³   ³   CHANGELOG.md
+        ³   ³   Clock.php
+        ³   ³   ClockAwareTrait.php
+        ³   ³   ClockInterface.php
+        ³   ³   composer.json
+        ³   ³   DatePoint.php
+        ³   ³   LICENSE
+        ³   ³   MockClock.php
+        ³   ³   MonotonicClock.php
+        ³   ³   NativeClock.php
+        ³   ³   README.md
+        ³   ³   
+        ³   ÃÄÄÄResources
+        ³   ³       now.php
+        ³   ³       
+        ³   ÀÄÄÄTest
+        ³           ClockSensitiveTrait.php
+        ³           
+        ÃÄÄÄdeprecation-contracts
+        ³       CHANGELOG.md
+        ³       composer.json
+        ³       function.php
+        ³       LICENSE
+        ³       README.md
+        ³       
+        ÃÄÄÄpolyfill-mbstring
+        ³   ³   bootstrap.php
+        ³   ³   bootstrap80.php
+        ³   ³   composer.json
+        ³   ³   LICENSE
+        ³   ³   Mbstring.php
+        ³   ³   README.md
+        ³   ³   
+        ³   ÀÄÄÄResources
+        ³       ÀÄÄÄunidata
+        ³               caseFolding.php
+        ³               lowerCase.php
+        ³               titleCaseRegexp.php
+        ³               upperCase.php
+        ³               
+        ÃÄÄÄpolyfill-php83
+        ³   ³   bootstrap.php
+        ³   ³   bootstrap81.php
+        ³   ³   composer.json
+        ³   ³   LICENSE
+        ³   ³   Php83.php
+        ³   ³   README.md
+        ³   ³   
+        ³   ÀÄÄÄResources
+        ³       ÀÄÄÄstubs
+        ³               DateError.php
+        ³               DateException.php
+        ³               DateInvalidOperationException.php
+        ³               DateInvalidTimeZoneException.php
+        ³               DateMalformedIntervalStringException.php
+        ³               DateMalformedPeriodStringException.php
+        ³               DateMalformedStringException.php
+        ³               DateObjectError.php
+        ³               DateRangeError.php
+        ³               Override.php
+        ³               SQLite3Exception.php
+        ³               
+        ÃÄÄÄtranslation
+        ³   ³   CatalogueMetadataAwareInterface.php
+        ³   ³   CHANGELOG.md
+        ³   ³   composer.json
+        ³   ³   DataCollectorTranslator.php
+        ³   ³   IdentityTranslator.php
+        ³   ³   LICENSE
+        ³   ³   LocaleSwitcher.php
+        ³   ³   LoggingTranslator.php
+        ³   ³   MessageCatalogue.php
+        ³   ³   MessageCatalogueInterface.php
+        ³   ³   MetadataAwareInterface.php
+        ³   ³   PseudoLocalizationTranslator.php
+        ³   ³   README.md
+        ³   ³   TranslatableMessage.php
+        ³   ³   Translator.php
+        ³   ³   TranslatorBag.php
+        ³   ³   TranslatorBagInterface.php
+        ³   ³   
+        ³   ÃÄÄÄCatalogue
+        ³   ³       AbstractOperation.php
+        ³   ³       MergeOperation.php
+        ³   ³       OperationInterface.php
+        ³   ³       TargetOperation.php
+        ³   ³       
+        ³   ÃÄÄÄCommand
+        ³   ³       TranslationLintCommand.php
+        ³   ³       TranslationPullCommand.php
+        ³   ³       TranslationPushCommand.php
+        ³   ³       TranslationTrait.php
+        ³   ³       XliffLintCommand.php
+        ³   ³       
+        ³   ÃÄÄÄDataCollector
+        ³   ³       TranslationDataCollector.php
+        ³   ³       
+        ³   ÃÄÄÄDependencyInjection
+        ³   ³       DataCollectorTranslatorPass.php
+        ³   ³       LoggingTranslatorPass.php
+        ³   ³       TranslationDumperPass.php
+        ³   ³       TranslationExtractorPass.php
+        ³   ³       TranslatorPass.php
+        ³   ³       TranslatorPathsPass.php
+        ³   ³       
+        ³   ÃÄÄÄDumper
+        ³   ³       CsvFileDumper.php
+        ³   ³       DumperInterface.php
+        ³   ³       FileDumper.php
+        ³   ³       IcuResFileDumper.php
+        ³   ³       IniFileDumper.php
+        ³   ³       JsonFileDumper.php
+        ³   ³       MoFileDumper.php
+        ³   ³       PhpFileDumper.php
+        ³   ³       PoFileDumper.php
+        ³   ³       QtFileDumper.php
+        ³   ³       XliffFileDumper.php
+        ³   ³       YamlFileDumper.php
+        ³   ³       
+        ³   ÃÄÄÄException
+        ³   ³       ExceptionInterface.php
+        ³   ³       IncompleteDsnException.php
+        ³   ³       InvalidArgumentException.php
+        ³   ³       InvalidResourceException.php
+        ³   ³       LogicException.php
+        ³   ³       MissingRequiredOptionException.php
+        ³   ³       NotFoundResourceException.php
+        ³   ³       ProviderException.php
+        ³   ³       ProviderExceptionInterface.php
+        ³   ³       RuntimeException.php
+        ³   ³       UnsupportedSchemeException.php
+        ³   ³       
+        ³   ÃÄÄÄExtractor
+        ³   ³   ³   AbstractFileExtractor.php
+        ³   ³   ³   ChainExtractor.php
+        ³   ³   ³   ExtractorInterface.php
+        ³   ³   ³   PhpAstExtractor.php
+        ³   ³   ³   
+        ³   ³   ÀÄÄÄVisitor
+        ³   ³           AbstractVisitor.php
+        ³   ³           ConstraintVisitor.php
+        ³   ³           TranslatableMessageVisitor.php
+        ³   ³           TransMethodVisitor.php
+        ³   ³           
+        ³   ÃÄÄÄFormatter
+        ³   ³       IntlFormatter.php
+        ³   ³       IntlFormatterInterface.php
+        ³   ³       MessageFormatter.php
+        ³   ³       MessageFormatterInterface.php
+        ³   ³       
+        ³   ÃÄÄÄLoader
+        ³   ³       ArrayLoader.php
+        ³   ³       CsvFileLoader.php
+        ³   ³       FileLoader.php
+        ³   ³       IcuDatFileLoader.php
+        ³   ³       IcuResFileLoader.php
+        ³   ³       IniFileLoader.php
+        ³   ³       JsonFileLoader.php
+        ³   ³       LoaderInterface.php
+        ³   ³       MoFileLoader.php
+        ³   ³       PhpFileLoader.php
+        ³   ³       PoFileLoader.php
+        ³   ³       QtFileLoader.php
+        ³   ³       XliffFileLoader.php
+        ³   ³       YamlFileLoader.php
+        ³   ³       
+        ³   ÃÄÄÄProvider
+        ³   ³       AbstractProviderFactory.php
+        ³   ³       Dsn.php
+        ³   ³       FilteringProvider.php
+        ³   ³       NullProvider.php
+        ³   ³       NullProviderFactory.php
+        ³   ³       ProviderFactoryInterface.php
+        ³   ³       ProviderInterface.php
+        ³   ³       TranslationProviderCollection.php
+        ³   ³       TranslationProviderCollectionFactory.php
+        ³   ³       
+        ³   ÃÄÄÄReader
+        ³   ³       TranslationReader.php
+        ³   ³       TranslationReaderInterface.php
+        ³   ³       
+        ³   ÃÄÄÄResources
+        ³   ³   ³   functions.php
+        ³   ³   ³   
+        ³   ³   ÃÄÄÄbin
+        ³   ³   ³       translation-status.php
+        ³   ³   ³       
+        ³   ³   ÃÄÄÄdata
+        ³   ³   ³       parents.json
+        ³   ³   ³       
+        ³   ³   ÀÄÄÄschemas
+        ³   ³           xliff-core-1.2-transitional.xsd
+        ³   ³           xliff-core-2.0.xsd
+        ³   ³           xml.xsd
+        ³   ³           
+        ³   ÃÄÄÄTest
+        ³   ³       AbstractProviderFactoryTestCase.php
+        ³   ³       IncompleteDsnTestTrait.php
+        ³   ³       ProviderFactoryTestCase.php
+        ³   ³       ProviderTestCase.php
+        ³   ³       
+        ³   ÃÄÄÄUtil
+        ³   ³       ArrayConverter.php
+        ³   ³       XliffUtils.php
+        ³   ³       
+        ³   ÀÄÄÄWriter
+        ³           TranslationWriter.php
+        ³           TranslationWriterInterface.php
+        ³           
+        ÀÄÄÄtranslation-contracts
+            ³   CHANGELOG.md
+            ³   composer.json
+            ³   LICENSE
+            ³   LocaleAwareInterface.php
+            ³   README.md
+            ³   TranslatableInterface.php
+            ³   TranslatorInterface.php
+            ³   TranslatorTrait.php
+            ³   
+            ÀÄÄÄTest
+                    TranslatorTest.php
+                    
